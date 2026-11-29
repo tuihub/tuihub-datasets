@@ -10457,11 +10457,13 @@
         "Yoru ga Kuru! -Square of the Moon- Remastered - Censored Edition",
         "Yoru ga Kuru! -Square of the Moon- Remastered - Download Edition",
         "Yoru ga Kuru! -Square of the Moon- Remastered - Package Edition",
+        "Yoru ga Kuru! -Square of the Moon- Remastered - Trial Edition",
         "夜が来る!-Square of the MOON- Remastered - 18+ patch",
         "夜が来る!-Square of the MOON- Remastered - Censored Edition",
         "夜が来る！-Square of the MOON-",
         "夜が来る！-Square of the MOON- Remastered ダウンロード版",
         "夜が来る！-Square of the MOON- Remastered パッケージ版",
+        "夜が来る！-Square of the MOON- Remastered 体験版",
         "夜が来る！-Square of the MOON- 廉価版",
         "夜来了",
         "邪夜将至",
@@ -11865,11 +11867,14 @@
       "vndb": "v581",
       "names": [
         "Kimi ga Aruji de Shitsuji ga Ore de",
+        "Kimi ga Aruji de Shitsuji ga Ore de - Decensor Patch",
         "Kimi ga Aruji de Shitsuji ga Ore de - Download Edition",
         "Kimi ga Aruji de Shitsuji ga Ore de - First Press Limited Edition",
         "Kimi ga Aruji de Shitsuji ga Ore de - Regular Edition",
+        "Kimi ga Aruji de Shitsuji ga Ore de — English Translation",
         "你是主人我是仆",
         "君が主で執事が俺で",
+        "君が主で執事が俺で - Decensor Patch",
         "君が主で執事が俺で ダウンロード版",
         "君が主で執事が俺で 初回限定版",
         "君が主で執事が俺で 通常版"
@@ -14197,6 +14202,7 @@
       "bangumi": "166108",
       "vndb": "v739",
       "names": [
+        "C's Break",
         "Fatal Relations",
         "Jinduan zhi Xuezu",
         "Jìnduàn zhī Xuèzú",
@@ -15388,8 +15394,10 @@
         "Komorebi ni Yureru Tamashii no Koe - First Press Edition",
         "Komorebi ni Yureru Tamashii no Koe - Memorial Edition",
         "Komorebi ni Yureru Tamashii no Koe - Trial Edition",
+        "Komorebi ni Yureru Tamashii no Koe Memorial Edition claude-4.5-opus Fanyi Buding",
         "こもれびに揺れる魂のこえ",
         "こもれびに揺れる魂のこえ Memorial Edition",
+        "こもれびに揺れる魂のこえ Memorial Edition claude-4.5-opus翻译补丁",
         "こもれびに揺れる魂のこえ ダウンロード版",
         "こもれびに揺れる魂のこえ 体験版",
         "こもれびに揺れる魂のこえ 初回版"
@@ -31200,6 +31208,7 @@
       "names": [
         "Full Metal Daemon Muramasa",
         "Full Metal Daemon Muramasa - 18+ Patch for GOG",
+        "Full Metal Daemon Muramasa - 2K HD Patch",
         "Full Metal Daemon Muramasa - Censored Edition",
         "Full Metal Daemon Muramasa - Collector's Edition",
         "Full Metal Daemon Muramasa - Download Edition",
@@ -34498,10 +34507,10 @@
       "vndb": "v2261",
       "names": [
         "DiaboLiQuE",
+        "DiaboLiQuE - Low Price Edition",
+        "DiaboLiQuE remaster",
         "DiaboLiQuE－デアボリカ－",
         "DiaboLiQuE－デアボリカ－ 廉価版",
-        "Diabolique",
-        "Diabolique - Low Price Edition",
         "デアボリカ"
       ]
     },
@@ -35492,6 +35501,7 @@
         "Kakyuusei Remake - Download Deluxe Edition",
         "Kakyuusei Remake - Download Regular Edition",
         "Kakyuusei Remake - Package Edition",
+        "Kakyuusei Remake - Trial Edition",
         "Kakyuusei for Macintosh",
         "Xiajisheng",
         "下級生",
@@ -35501,6 +35511,7 @@
         "下級生リメイク ダウンロード豪華版",
         "下級生リメイク ダウンロード通常版",
         "下級生リメイク パッケージ版",
+        "下級生リメイク 体験版",
         "下级生"
       ]
     },
@@ -35573,6 +35584,7 @@
         "Nonomura Byouin no Hitobito - Download Edition",
         "Nonomura Byouin no Hitobito - Remake - Download Edition",
         "Nonomura Byouin no Hitobito - Remake - Package Edition",
+        "Nonomura Byouin no Hitobito - Remake - Trial Edition",
         "Nonomura Byouin no Hitobito - Windows 3.1 Edition",
         "Nonomura Byouin no Hitobito - Windows 95 Edition",
         "野々村病院の人々",
@@ -35581,6 +35593,7 @@
         "野々村病院の人々 ダウンロード版",
         "野々村病院の人々 リメイク ダウンロード版",
         "野々村病院の人々 リメイク パッケージ版",
+        "野々村病院の人々 リメイク 体験版",
         "野野村病院的人们"
       ]
     },
@@ -35594,6 +35607,7 @@
         "Nonomura Byouin no Hitobito - Remake",
         "Nonomura Byouin no Hitobito - Remake - Download Edition",
         "Nonomura Byouin no Hitobito - Remake - Package Edition",
+        "Nonomura Byouin no Hitobito - Remake - Trial Edition",
         "Nonomura Byouin no Hitobito - Windows 3.1 Edition",
         "Nonomura Byouin no Hitobito - Windows 95 Edition",
         "野々村病院の人々",
@@ -35603,6 +35617,7 @@
         "野々村病院の人々 リメイク",
         "野々村病院の人々 リメイク ダウンロード版",
         "野々村病院の人々 リメイク パッケージ版",
+        "野々村病院の人々 リメイク 体験版",
         "野野村病院的人们 重制版"
       ]
     },
@@ -50803,6 +50818,7 @@
         "Yakin Byoutou - Reprint Edition+ Package Edition",
         "Yakin Byoutou Remake - Download Edition",
         "Yakin Byoutou Remake - Package Edition",
+        "Yakin Byoutou Remake - Trial Edition",
         "Ye Qin Bing Dong",
         "Ye Qin Bing Dong - 18+ Patch",
         "Ye Qin Bing Dong - Censored Edition",
@@ -50816,7 +50832,8 @@
         "夜勤病棟 復刻版+ ダウンロード版",
         "夜勤病棟 復刻版+ パッケージ版",
         "夜勤病棟リメイク DL版",
-        "夜勤病棟リメイク パッケージ版"
+        "夜勤病棟リメイク パッケージ版",
+        "夜勤病棟リメイク 体験版"
       ]
     },
     {
@@ -78298,8 +78315,10 @@
       "names": [
         "Fu-ta-ba",
         "Fu-ta-ba - Download Edition",
+        "Fu-ta-ba - Package Edition",
         "ふ・た・ば",
-        "ふ・た・ば ダウンロード版"
+        "ふ・た・ば ダウンロード版",
+        "ふ・た・ば パッケージ版"
       ]
     },
     {
@@ -88723,8 +88742,10 @@
       "bangumi": "176191",
       "vndb": "v7183",
       "names": [
+        "Chenji Zouxiang Anye zhi Qu",
         "Seijaku wa Yami no Shirabe",
         "Seijaku wa Yami no Shirabe - Trial Edition",
+        "沉寂奏响暗夜之曲",
         "静寂は闇の調べ",
         "静寂は闇の調べ 体験版"
       ]
@@ -108638,7 +108659,7 @@
       "bangumi": "203914",
       "vndb": "v9462",
       "names": [
-        "Hot Milk",
+        "Hot MILK",
         "ほっとMILK"
       ]
     },
@@ -124310,6 +124331,7 @@
         "\"Kareshi Inai Reki = Nenrei\" Ja, Doushite Ikenai no yo!? ~Sei Torea Gakuen Ren'ai Kinshi Rei~ Download Edition",
         "\"Kareshi Inai Reki = Nenrei\" Ja, Doushite Ikenai no yo!? ~Sei Torea Gakuen Ren'ai Kinshi Rei~ Full HD Edition",
         "\"Kareshi Inai Reki = Nenrei\" Ja, Doushite Ikenai no yo!? ~Sei Torea Gakuen Ren'ai Kinshi Rei~ Trial Edition",
+        "Kareshi Inai Reki = Nenrei\" Ja, Doushite Ikenai no yo!? ~Sei Torea Gakuen Ren'ai Kinshi Rei~",
         "『彼氏いない歴＝年齢』じゃ、 どうしてイケナイのよ！？ ～聖トレア学園恋愛禁止令～",
         "『彼氏いない歴＝年齢』じゃ、どうしてイケナイのよ!? ～聖トレア学園恋愛禁止令～",
         "『彼氏いない歴＝年齢』じゃ、どうしてイケナイのよ!? ～聖トレア学園恋愛禁止令～ Full HD版",
@@ -150163,6 +150185,7 @@
       "vndb": "v14556",
       "names": [
         "Big Black Cock & Big Black Butt & My Sweet Wife",
+        "Otonari no Kokujin Otto ni Dakarete Modaeru Saiai no Tsuma. Sono Hikikae ni Ajiwau Kokujinzuma no Hada. ~Rebirth~",
         "Otonari no Kokujin Otto ni Dakarete Nakimodaeru Saiai no Tsuma. Sono Hikikae ni Ajiwau Kokujin Tsuma no Hada. -Big Black Cock & Big Black Butt & My Sweet Wife-",
         "Otonari no Kokujin Otto ni Dakarete Nakimodaeru Saiai no Tsuma. Sono Hikikae ni Ajiwau Kokujin Tsuma no Hada. -Big Black Cock & Big Black Butt & My Sweet Wife- Download Edition",
         "Otonari no Kokujin Otto ni Dakarete Nakimodaeru Saiai no Tsuma. Sono Hikikae ni Ajiwau Kokujin Tsuma no Hada. -Big Black Cock & Big Black Butt & My Sweet Wife- Package Edition",
@@ -157591,13 +157614,15 @@
         "Demon Busters ~Ecchi na Ecchi na Demon Taiji~",
         "Demon Busters ~Ecchi na Ecchi na Demon Taiji~ Download Edition",
         "Demon Busters ~Ecchi na Ecchi na Demon Taiji~ Imouto Route Append Patch",
+        "Demon Busters ~Ecchi na Ecchi na Demon Taiji~ Imouto Route Append Patch - Download Edition",
         "Demon Busters ~Ecchi na Ecchi na Demon Taiji~ Trial Edition",
         "Demon Busters ~Ecchi na Ecchi na Demon Taiji~ Trial Edition 2",
         "デーモンバスターズ ～えっちなえっちなデーモン退治～",
         "デーモンバスターズ ～えっちなえっちなデーモン退治～ ダウンロード版",
         "デーモンバスターズ ～えっちなえっちなデーモン退治～ 体験版",
         "デーモンバスターズ ～えっちなえっちなデーモン退治～ 体験版2",
-        "デーモンバスターズ ～えっちなえっちなデーモン退治～ 妹ルート追加パッチ"
+        "デーモンバスターズ ～えっちなえっちなデーモン退治～ 妹ルート追加パッチ",
+        "デーモンバスターズ ～えっちなえっちなデーモン退治～ 妹ルート追加パッチ ダウンロード版"
       ]
     },
     {
@@ -163762,21 +163787,25 @@
       "names": [
         "Guaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~",
+        "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:birth/Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+ DLC",
+        "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:birth/Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+ DLC",
         "Kuaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World -",
+        "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:birth/Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light - Demo",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+ DLC",
         "快盗天使ツインエンジェル 〜時とセカイの迷宮〜",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～",
+        "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:birth/Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light - Demo",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light+",
@@ -163796,21 +163825,25 @@
       "names": [
         "Guaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~",
+        "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:birth/Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+ DLC",
+        "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:birth/Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+ DLC",
         "Kuaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World -",
+        "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:birth/Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light - Demo",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+ DLC",
         "快盗天使ツインエンジェル 〜時とセカイの迷宮〜",
         "快盗天使ツインエンジェル 〜時とセカイの迷宮〜 Re:light",
+        "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:birth/Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light - Demo",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light+",
@@ -163830,20 +163863,24 @@
       "names": [
         "Guaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~",
+        "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:birth/Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+ DLC",
+        "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:birth/Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+ DLC",
         "Kuaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World -",
+        "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:birth/Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light - Demo",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+ DLC",
         "快盗天使ツインエンジェル 〜時とセカイの迷宮〜",
+        "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:birth/Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light - Demo",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light+",
@@ -163862,20 +163899,24 @@
       "names": [
         "Guaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~",
+        "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:birth/Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light - Demo",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+",
         "Kaitou Tenshi Twin Angel ~Toki to Sekai no Labyrinth~ Re:light+ DLC",
+        "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:birth/Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+",
         "Kuaidao Tianshi Shuangbaotai ~Shijian yu Shijie de Migong~ Re:light+ DLC",
         "Kuaidao Tianshi Shuangbaotai: ~Shijian yu Shijie de Migong~",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World -",
+        "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:birth/Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light - Demo",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+ DLC",
         "快盗天使ツインエンジェル 〜時とセカイの迷宮〜",
+        "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:birth/Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light - Demo",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light+",
@@ -192978,7 +193019,6 @@
       "names": [
         "Lemures Blue no Gozen 2 Ji",
         "Lemures Blue no Gozen 2 Ji Trial Edition",
-        "Lemures Blue's 2 A.M",
         "Lemures Blue's 2 A.M.",
         "Lemures Blue's 2 A.M. Demo",
         "レムレスブルーの午前２時",
@@ -201058,6 +201098,7 @@
         "Rance X - Showdown",
         "Rance X - Showdown - AI translation",
         "Rance X -Kessen-",
+        "Rance X -Showdown- English AI Translation",
         "Rance X Card Skills and Bonuses patch",
         "Rance Ⅹ -決戦-",
         "Rance10",
@@ -209271,14 +209312,15 @@
         "Doki Doki Literature Club! 繁體中文化模組 v1.03",
         "Doki Doki Literaturnyi klub!",
         "Doki Doki Літературний клуб!",
-        "Xin Dong Dong Wen Xue She!",
         "Xin Tiao Wen Xue Bu!",
+        "Xin Tiao Wen Xue She!",
         "ドキドキ文芸部!",
         "ドキドキ文芸部！",
         "心动文学俱乐部！",
         "心動動文學社！",
         "心跳文学社！",
-        "心跳文学部！"
+        "心跳文学部！",
+        "心跳文學社！"
       ]
     },
     {
@@ -209295,13 +209337,13 @@
         "Doki Doki Literature Club! 繁體中文化模組 v1.03",
         "Doki Doki Literaturnyi klub!",
         "Doki Doki Літературний клуб!",
-        "Xin Dong Dong Wen Xue She!",
         "Xin Tiao Wen Xue Bu!",
+        "Xin Tiao Wen Xue She!",
         "ドキドキ文芸部!",
         "ドキドキ文芸部！",
-        "心動動文學社！",
         "心跳文学部 Plus!",
-        "心跳文学部！"
+        "心跳文学部！",
+        "心跳文學社！"
       ]
     },
     {
@@ -222607,7 +222649,7 @@
       ]
     },
     {
-      "steam": "",
+      "steam": "4368520",
       "bangumi": "256595",
       "vndb": "v23732",
       "names": [
@@ -225794,7 +225836,9 @@
       "bangumi": "431868",
       "vndb": "v24371",
       "names": [
-        "KARAKARA3"
+        "KARAKARA3",
+        "KARAKARA3 - 18+ Patch",
+        "KARAKARA3 - Censored Edition"
       ]
     },
     {
@@ -225853,7 +225897,6 @@
       "vndb": "v24380",
       "names": [
         "Kyonyuu Elf Oyako Saimin",
-        "Kyonyuu Elf Oyako Saimin \"Hai...... Ningen-sama no Ochi*po o Oyako de Shabusarete Itadakimasu......",
         "Kyonyuu Elf Oyako Saimin \"Hai...... Ningen-sama no Ochi*po o Oyako de Shabusarete Itadakimasu......\"",
         "Kyonyuu Elf Oyako Saimin \"Hai...... Ningen-sama no Ochi*po o Oyako de Shabusarete Itadakimasu......\" - Download Edition",
         "巨乳エルフ母娘催眠",
@@ -240904,6 +240947,7 @@
       "bangumi": "330183",
       "vndb": "v26428",
       "names": [
+        "Chaoyinghe You Chaosongkua de Yingxiong Daluandou: Shenweizi Jiang Jiqing Ban!?",
         "Gekijouban!? Gachi Yuru Hero Battle Kamuikko-tan",
         "Gekijouban!? Gachi Yuru Hero Battle Kamuikko-tan - Download Edition",
         "Hardcore Yet Laid-Back Hero Battle: KAMUIKKO-TAN Passionate Edition!?",
@@ -253467,8 +253511,12 @@
       "vndb": "v28403",
       "names": [
         "Yakan Shinsatsu",
+        "Yakan Shinsatsu - Download Edition",
+        "Yakan Shinsatsu - Package Edition",
         "ヤカンシンサツ",
-        "夜姦診察"
+        "夜姦診察",
+        "夜姦診察 ダウンロード版",
+        "夜姦診察 パッケージ版"
       ]
     },
     {
@@ -253477,8 +253525,12 @@
       "vndb": "v28404",
       "names": [
         "Sotozuma",
+        "Sotozuma - Download Edition",
+        "Sotozuma - Package Edition",
         "ソトヅマ",
-        "他人妻"
+        "他人妻",
+        "他人妻 ダウンロード版",
+        "他人妻 パッケージ版"
       ]
     },
     {
@@ -256250,6 +256302,7 @@
       "names": [
         "Akatsuki Yureru Koi Akari",
         "Akatsuki Yureru Koi Akari - Download Edition",
+        "Akatsuki Yureru Koi Akari - English Translation Patch",
         "Akatsuki Yureru Koi Akari - First Press Edition",
         "Akatsuki Yureru Koi Akari - Suzakuin Momiji Dakimakura Cover-included Edition",
         "Akatsuki Yureru Koi Akari - Trial Edition",
@@ -256269,6 +256322,7 @@
       "names": [
         "Akatsuki Yureru Koi Akari",
         "Akatsuki Yureru Koi Akari - Download Edition",
+        "Akatsuki Yureru Koi Akari - English Translation Patch",
         "Akatsuki Yureru Koi Akari - First Press Edition",
         "Akatsuki Yureru Koi Akari - Suzakuin Momiji Dakimakura Cover-included Edition",
         "Akatsuki Yureru Koi Akari - Trial Edition",
@@ -273594,6 +273648,40 @@
       ]
     },
     {
+      "steam": "5442720",
+      "bangumi": "386123",
+      "vndb": "v31360",
+      "names": [
+        "OLNF",
+        "Our Life: Now & Forever",
+        "Our Life: Now & Forever - Early Access",
+        "Our Life: Now & Forever - Expanded Demo",
+        "Our Life: Now & Forever - Mini Demo",
+        "Our Life: Now & Forever - Step 1 DLC",
+        "Our Life: Now & Forever - Step 2 DLC",
+        "Women de Shenghuo: Xianzai he Yongyuan - Demo",
+        "我们的生活：现在和永远",
+        "我们的生活：现在和永远 Demo"
+      ]
+    },
+    {
+      "steam": "5442730",
+      "bangumi": "386123",
+      "vndb": "v31360",
+      "names": [
+        "OLNF",
+        "Our Life: Now & Forever",
+        "Our Life: Now & Forever - Early Access",
+        "Our Life: Now & Forever - Expanded Demo",
+        "Our Life: Now & Forever - Mini Demo",
+        "Our Life: Now & Forever - Step 1 DLC",
+        "Our Life: Now & Forever - Step 2 DLC",
+        "Women de Shenghuo: Xianzai he Yongyuan - Demo",
+        "我们的生活：现在和永远",
+        "我们的生活：现在和永远 Demo"
+      ]
+    },
+    {
       "steam": "1189070",
       "bangumi": "579389",
       "vndb": "v31361",
@@ -283328,7 +283416,7 @@
       "names": [
         "Long Story Short",
         "Long Story Short - Unofficial Ren'Py Port [v0.10.r2]",
-        "Long Story Short v0.11a0.1"
+        "Long Story Short v0.11b"
       ]
     },
     {
@@ -294887,9 +294975,11 @@
         "Oshino Ruka wa Iyashite Agetai",
         "Oshino Ruka wa Iyashite Agetai - Download Edition",
         "Oshino Ruka wa Iyashite Agetai - Package Edition",
+        "Oshino Ruka wa Iyashite Agetai - Trial Edition",
         "忍野路加は癒やしてあげたい",
         "忍野路加は癒やしてあげたい ダウンロード版",
-        "忍野路加は癒やしてあげたい パッケージ版"
+        "忍野路加は癒やしてあげたい パッケージ版",
+        "忍野路加は癒やしてあげたい 体験版"
       ]
     },
     {
@@ -308085,8 +308175,10 @@
         "Mashikyuu Seijou Bianca ∞ Noein ~Shuuen Naki Haka to Etsuraku no Rengoku~",
         "Mashikyuu Seijou Bianca ∞ Noein ~Shuuen Naki Haka to Etsuraku no Rengoku~ DL Edition",
         "Mashikyuu Seijou Bianca ∞ Noein ~Shuuen Naki Haka to Etsuraku no Rengoku~ PK Edition",
+        "Mo Zigong Shengnü Bianca∽Noein～Wujin de Poshen he Yuele de Lianyu～",
         "Xieyin de Sheng Jipin 3～Mo Zigong Shengnü Bianca∽Noein",
         "邪淫的生祭品3～魔子宫圣女比安卡∽诺瑷茵",
+        "魔子宫圣女比安卡∽诺瑷茵～无尽的破身和悦乐的炼狱～",
         "魔子宮聖女 ビアンカ∽ノエイン～終焉なき破瓜と悦楽の煉獄～",
         "魔子宮聖女 ビアンカ∽ノエイン～終焉なき破瓜と悦楽の煉獄～ DL版",
         "魔子宮聖女 ビアンカ∽ノエイン～終焉なき破瓜と悦楽の煉獄～ PK版"
@@ -311607,6 +311699,15 @@
     },
     {
       "steam": "2807250",
+      "bangumi": "",
+      "vndb": "v40509",
+      "names": [
+        "My Friend's Family",
+        "My Friend's Family - Demo"
+      ]
+    },
+    {
+      "steam": "2807520",
       "bangumi": "",
       "vndb": "v40509",
       "names": [
@@ -321586,6 +321687,8 @@
       "names": [
         "Garudoma -Joshiryou no Kanrinin-",
         "Garudoma -Joshiryou no Kanrinin- Download Edition",
+        "Garudoma -Joshiryou no Kanrinin- Package Edition",
+        "Garudoma -Joshiryou no Kanrinin- Trial Edition",
         "Girls’ Dorm -Managing an All-Girls’ Dormitory-",
         "Girls’ Dorm -Managing an All-Girls’ Dormitory- 18+ patch",
         "Girls’ Dorm -Managing an All-Girls’ Dormitory- Censored Edition",
@@ -321599,6 +321702,8 @@
         "Nüzi sushe -nüzi sushe de guanliyuan- Censored Edition",
         "ガルドマ -女子寮の管理人-",
         "ガルドマ -女子寮の管理人- ダウンロード版",
+        "ガルドマ -女子寮の管理人- パッケージ版",
+        "ガルドマ -女子寮の管理人- 体験版",
         "ガルドマ-女子寮の管理人-",
         "女子宿舍 -女子宿舍的管理員-",
         "女子宿舍 -女子宿舍的管理員- 18+ patch",
@@ -329541,7 +329646,7 @@
         "Loverse",
         "Loverse - Demo",
         "Loverse - Early Access",
-        "Loverse v0.2610.0"
+        "Loverse v0.2611.0"
       ]
     },
     {
@@ -332386,8 +332491,7 @@
       "bangumi": "",
       "vndb": "v47121",
       "names": [
-        "Unexpected Consequences",
-        "Unexpected Consequences - v0.23"
+        "Unexpected Consequences"
       ]
     },
     {
@@ -334040,6 +334144,8 @@
       "names": [
         "Garudoma -Joshiryou no Kanrinin- After",
         "Garudoma -Joshiryou no Kanrinin- After - Download Edition",
+        "Garudoma -Joshiryou no Kanrinin- After - Package Edition",
+        "Garudoma -Joshiryou no Kanrinin- After - Trial Edition",
         "Girls’ Dorm -Managing an All-Girls’ Dormitory- After",
         "Girls’ Dorm -Managing an All-Girls’ Dormitory- After -",
         "Girls’ Dorm -Managing an All-Girls’ Dormitory- After - 18+ patch",
@@ -334054,6 +334160,8 @@
         "ガルドマ -女子寮の管理人- After",
         "ガルドマ-女子寮の管理人-After",
         "ガルドマ-女子寮の管理人-After DL版",
+        "ガルドマ-女子寮の管理人-After パッケージ版",
+        "ガルドマ-女子寮の管理人-After 体験版",
         "女子宿舍 -女子宿舍的管理員- After",
         "女子宿舍 -女子宿舍的管理員- After - 18+ patch",
         "女子宿舍 -女子宿舍的管理員- After - Censored Edition",
@@ -338066,7 +338174,7 @@
       ]
     },
     {
-      "steam": "",
+      "steam": "4838120",
       "bangumi": "470297",
       "vndb": "v48532",
       "names": [
@@ -349572,10 +349680,10 @@
       "bangumi": "496527",
       "vndb": "v51021",
       "names": [
-        "Can Yin Xi Shaonian Shaonü DEMO",
         "Canyinxi Shaonian Shaonü",
-        "Type Noise: Shonen Shojo",
-        "Type Noise: Shonen Shojo DEMO",
+        "Canyinxi Shaonian Shaonü DEMO",
+        "Type-NOISE: Shonen Shojo",
+        "Type-NOISE: Shonen Shojo DEMO",
         "Type-NOISE:ShonenShojo",
         "Type-Noise: Shonen Shojo",
         "Zatsuon-kei Shounen Shoujo",
@@ -349592,10 +349700,10 @@
       "bangumi": "496527",
       "vndb": "v51021",
       "names": [
-        "Can Yin Xi Shaonian Shaonü DEMO",
         "Canyinxi Shaonian Shaonü",
-        "Type Noise: Shonen Shojo",
-        "Type Noise: Shonen Shojo DEMO",
+        "Canyinxi Shaonian Shaonü DEMO",
+        "Type-NOISE: Shonen Shojo",
+        "Type-NOISE: Shonen Shojo DEMO",
         "Type-NOISE:ShonenShojo",
         "Type-Noise: Shonen Shojo",
         "Zatsuon-kei Shounen Shoujo",
@@ -356105,18 +356213,6 @@
       ]
     },
     {
-      "steam": "",
-      "bangumi": "536313",
-      "vndb": "v52376",
-      "names": [
-        "Profiler",
-        "Profiler 0.3.5",
-        "侧写师",
-        "侧写者",
-        "探测器"
-      ]
-    },
-    {
       "steam": "3304840",
       "bangumi": "523927",
       "vndb": "v52385",
@@ -357515,11 +357611,16 @@
       ]
     },
     {
-      "steam": "",
+      "steam": "5443780",
       "bangumi": "512796",
       "vndb": "v52702",
       "names": [
+        "KoiHaji: Loser to Lover",
+        "KoiHaji: Loser to Lover - Censored Edition",
+        "Lian'ai Chuci Jianmian - Censored Edition",
+        "Lian'ai, Chuci Jianmian",
         "Ren'ai, Hajimemashite",
+        "Ren'ai, Hajimemashite  - Censored Edition",
         "Ren'ai, Hajimemashite - Deluxe Limited Edition",
         "Ren'ai, Hajimemashite - Download Edition",
         "Ren'ai, Hajimemashite - First Press Edition",
@@ -357527,12 +357628,15 @@
         "Yu Lian'ai Chuci Jianmian",
         "与恋爱初次见面",
         "恋愛、はじめまして",
+        "恋愛、はじめまして - Censored Edition",
         "恋愛、はじめまして ダウンロード版",
         "恋愛、はじめまして 体験版",
         "恋愛、はじめまして 初回版",
         "恋愛、はじめまして 豪華限定版",
         "恋爱、初邂逅",
-        "恋爱初邂逅"
+        "恋爱初次见面 - Censored Edition",
+        "恋爱初邂逅",
+        "恋爱，初次见面"
       ]
     },
     {
@@ -366297,7 +366401,7 @@
       "vndb": "v54843",
       "names": [
         "Shattered Minds",
-        "Shattered Minds v0.29 Beta"
+        "Shattered Minds v0.30 Beta"
       ]
     },
     {
@@ -373218,7 +373322,6 @@
       "names": [
         "He Maid Her Fall",
         "He Maid Her Fall - Demo",
-        "He Maid Her Fall v0.9.9",
         "妈妈为何这样"
       ]
     },
@@ -373229,7 +373332,6 @@
       "names": [
         "He Maid Her Fall",
         "He Maid Her Fall - Demo",
-        "He Maid Her Fall v0.9.9",
         "妈妈为何这样"
       ]
     },
@@ -382793,6 +382895,25 @@
       ]
     },
     {
+      "steam": "4976840",
+      "bangumi": "593796",
+      "vndb": "v59728",
+      "names": [
+        "Itsuwari no Alice -Retold Tale-",
+        "Itsuwari no Alice -Retold Tale- - Trial Edition",
+        "The False Alice -Retold Tale-",
+        "The False Alice -Retold Tale- - Trial Edition",
+        "Xuwang Ailisi -Qi Meng Chong Yuan-",
+        "Xuwang Ailisi -Qi Meng Chong Yuan- - Trial Edition",
+        "イツアリR",
+        "偽りのアリス -Retold Tale-",
+        "偽りのアリス -Retold Tale- 体験版",
+        "虚妄爱丽丝 -岐梦重缘-",
+        "虚妄爱丽丝 －岐梦重缘－",
+        "虚妄爱丽丝 －岐梦重缘－ - Trial Edition"
+      ]
+    },
+    {
       "steam": "",
       "bangumi": "470362",
       "vndb": "v59729",
@@ -385215,23 +385336,6 @@
       ]
     },
     {
-      "steam": "",
-      "bangumi": "560072",
-      "vndb": "v60331",
-      "names": [
-        "Tokeru Fuuka to Shirousagi",
-        "Tokeru Fuuka to Shirousagi - Package Edition",
-        "Tokeru Fuuka to Shirousagi - Trial Version",
-        "とける風花とシロうさぎ",
-        "とける風花とシロうさぎ パッケージ版",
-        "とける風花とシロうさぎ 体験版",
-        "とける風花と白うさぎ",
-        "とける風花（ふうか）と白うさぎ",
-        "融化的风花与白兔",
-        "風シロ"
-      ]
-    },
-    {
       "steam": "3892390",
       "bangumi": "723901",
       "vndb": "v60333",
@@ -385867,7 +385971,17 @@
       "bangumi": "687549",
       "vndb": "v60476",
       "names": [
-        "Atana"
+        "Atana",
+        "Atana - Demo"
+      ]
+    },
+    {
+      "steam": "4252570",
+      "bangumi": "687549",
+      "vndb": "v60476",
+      "names": [
+        "Atana",
+        "Atana - Demo"
       ]
     },
     {
@@ -386255,6 +386369,7 @@
       "bangumi": "612032",
       "vndb": "v60559",
       "names": [
+        "Beautiful Princess Claudia is a Breeding Onahole",
         "Biki Claudia wa Haramase Onaho ~Kouketsu na Hime ga Chin-make Kuppuku, Oui mo Idenshi mo Sashidashi Koubi Acme~",
         "Biki Claudia wa Haramase Onaho ~Kouketsu na Hime ga Chin-make Kuppuku, Oui mo Idenshi mo Sashidashi Koubi Acme~ Download Edition",
         "Biki Claudia wa Haramase Onaho ~Kouketsu na Hime ga Chin-make Kuppuku, Oui mo Idenshi mo Sashidashi Koubi Acme~ Package Edition",
@@ -389347,23 +389462,11 @@
       ]
     },
     {
-      "steam": "",
-      "bangumi": "617554",
-      "vndb": "v61291",
-      "names": [
-        "MINN ~Min inn~",
-        "MiNN ~Caprasomnia~",
-        "Minn_part1_Caprasomnia",
-        "Minn_part1_深眠在山羊墓场"
-      ]
-    },
-    {
       "steam": "4779730",
-      "bangumi": "697070",
+      "bangumi": "",
       "vndb": "v61291",
       "names": [
-        "MINN ~Min inn~",
-        "MiNN ~Caprasomnia~",
+        "MINN ~Caprasomnia~",
         "Minn_part1_Caprasomnia"
       ]
     },
@@ -389672,6 +389775,19 @@
         "Murasame",
         "村雨",
         "真・村雨"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "618700",
+      "vndb": "v61373",
+      "names": [
+        "Koi to Mahou no Tea Party",
+        "Koi to Mahou no Tea Party -mofmof wonderful days-",
+        "Lian yu Mofa de Chahui",
+        "恋と魔法のティーパーティー",
+        "恋と魔法のティーパーティー -mofmof wonderful days-",
+        "恋与魔法的茶会"
       ]
     },
     {
@@ -390117,7 +390233,7 @@
       "bangumi": "630145",
       "vndb": "v61487",
       "names": [
-        "Shirei no Koi",
+        "Shiryou no Koi",
         "Wangling zhi Lian",
         "Wraith’s Embrace",
         "Любовь Мертвеца",
@@ -393300,6 +393416,7 @@
       "bangumi": "632135",
       "vndb": "v62289",
       "names": [
+        "My Student’s Busty, Pure Mother Was My Mother Former Crush, So…",
         "Oshiego no Kyonyuu Seiso Haha ga Akogare no Moto Doukyuusei Datta no de Oyako NTR Nakadashi Haramase Suru Hanashi",
         "教え子の巨乳清楚母が憧れの元同級生だったので母娘NTR中出し孕ませする話",
         "教え子の巨乳清楚母が憧れの元同級生だったので母娘NTR中出し孕ませする話 DL版",
@@ -396398,6 +396515,7 @@
       "bangumi": "639196",
       "vndb": "v63109",
       "names": [
+        "Turning the Gal Who Uses My Place as a Hangout into a Cock-Worshipping Breeding Onahole",
         "Uchi o Tamariba ni Suru Gyaru o Nakadashi Zuke de Chin-kobi Haramase Onaho ni Shita",
         "Uchi o Tamariba ni Suru Gyaru o Nakadashi Zuke de Chin-kobi Haramase Onaho ni Shita - DL Edition",
         "Uchi o Tamariba ni Suru Gyaru o Nakadashi Zuke de Chin-kobi Haramase Onaho ni Shita - PK Edition",
@@ -400539,6 +400657,15 @@
       "names": [
         "Torikago to Kemono -Zangetsutan-",
         "鳥籠と獣 ―残月譚―"
+      ]
+    },
+    {
+      "steam": "5617190",
+      "bangumi": "",
+      "vndb": "v64145",
+      "names": [
+        "Qunqing Zhanfang",
+        "群青绽放"
       ]
     },
     {
@@ -408073,8 +408200,10 @@
       "vndb": "v66391",
       "names": [
         "Ai Ren Ru Yang Chong",
+        "Ai Ren Ru Yang Chong - Demo",
         "To Love Is To Keep A Pupa",
-        "爱人如养虫"
+        "爱人如养虫",
+        "爱人如养虫 Demo"
       ]
     },
     {
@@ -408383,9 +408512,29 @@
       "bangumi": "",
       "vndb": "v66531",
       "names": [
+        "Endless Summer Shoukougun - Demo",
         "Endless Summer Syndrome",
+        "Endless Summer Syndrome - Demo",
         "Wu Xiu Xia Ri Zong He Zheng",
-        "无休夏日综合征"
+        "Wuxiu Xiari Zonghezheng - Demo",
+        "エンドレスサマー症候群 Demo",
+        "无休夏日综合征",
+        "无休夏日综合征 Demo"
+      ]
+    },
+    {
+      "steam": "5578330",
+      "bangumi": "",
+      "vndb": "v66531",
+      "names": [
+        "Endless Summer Shoukougun - Demo",
+        "Endless Summer Syndrome",
+        "Endless Summer Syndrome - Demo",
+        "Wu Xiu Xia Ri Zong He Zheng",
+        "Wuxiu Xiari Zonghezheng - Demo",
+        "エンドレスサマー症候群 Demo",
+        "无休夏日综合征",
+        "无休夏日综合征 Demo"
       ]
     },
     {
@@ -409607,10 +409756,13 @@
         "One Night After",
         "One Night After - Download Edition",
         "One Night After - Trial Edition",
+        "Yi Ye zhi Hou - ONE NIGHT AFTER",
+        "Yi Ye zhi Hou / ONE NIGHT AFTER",
         "ワンナイトアフター",
         "ワンナイトアフター -ONE NIGHT AFTER-",
         "ワンナイトアフター -ONE NIGHT AFTER- DL版",
-        "ワンナイトアフター 体験版"
+        "ワンナイトアフター 体験版",
+        "一夜之后/ワンナイトアフター"
       ]
     },
     {
@@ -411781,6 +411933,7 @@
       "names": [
         "Kanojo no Imouto no Aza to Yuuwaku~ Jun'ai Nante Gomi Desu yo Senpai♡~",
         "Kanojo no Imouto no Aza to Yuuwaku~ Jun'ai Nante Gomi Desu yo Senpai♡~ Trial Edition",
+        "My Girlfriend’s Little Sister’s Cunning Seduction ~Pure Love Is Trash, Senpai~",
         "カノジョの妹のあざと誘惑～純愛なんてゴミですよ先輩♡～",
         "カノジョの妹のあざと誘惑～純愛なんてゴミですよ先輩♡～ 体験版"
       ]
@@ -411929,7 +412082,9 @@
       "vndb": "v68221",
       "names": [
         "DISK-Y",
-        "DISK-Y - Demo"
+        "DISK-Y - Demo",
+        "DISK-Y - Package Edition Floppy Disk",
+        "DISK-Y パッケージ版フロッピーディスク"
       ]
     },
     {
@@ -411938,7 +412093,9 @@
       "vndb": "v68221",
       "names": [
         "DISK-Y",
-        "DISK-Y - Demo"
+        "DISK-Y - Demo",
+        "DISK-Y - Package Edition Floppy Disk",
+        "DISK-Y パッケージ版フロッピーディスク"
       ]
     },
     {
@@ -412115,6 +412272,26 @@
       "vndb": "v68276",
       "names": [
         "20 Bucks Is 20 Bucks: A Never-Ending Story"
+      ]
+    },
+    {
+      "steam": "2477270",
+      "bangumi": "",
+      "vndb": "v68303",
+      "names": [
+        "Lust's Cupid",
+        "Lust's Cupid - Demo",
+        "Lust's Cupid v1.2.8"
+      ]
+    },
+    {
+      "steam": "3390560",
+      "bangumi": "",
+      "vndb": "v68303",
+      "names": [
+        "Lust's Cupid",
+        "Lust's Cupid - Demo",
+        "Lust's Cupid v1.2.8"
       ]
     },
     {
@@ -413783,11 +413960,19 @@
       "bangumi": "730179",
       "vndb": "v69051",
       "names": [
+        "Zombie Police - Mitako Tatatari's Cult Village Stream ZP",
+        "Zombie Police - Tatatari Mitako de Yinxi Cun Zhibo ZP",
+        "Zombie Police - Tatatari Mitako no Inshu-mura Haishin ZP",
+        "Zombie Police - 多多狸米塔子的因习村直播ZP",
+        "Zombie Police ~Linglie Shengxia de Xinnian~",
+        "Zombie Police ~Linglie Shengxia de Xinnian~ Demo",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~ Demo",
         "Zombie Police ～凛冽盛夏的新年～",
+        "Zombie Police ～凛冽盛夏的新年～ Demo",
         "Zombie Police: Midsummer Unhappy New Year",
         "Zombie Police: Midsummer Unhappy New Year Demo",
+        "ゾンビポリス - 多々狸ミタコの因習村配信ZP",
         "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～",
         "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～ Demo",
         "僵尸刑警 ～凛冽盛夏的新年～"
@@ -413798,11 +413983,42 @@
       "bangumi": "730179",
       "vndb": "v69051",
       "names": [
+        "Zombie Police - Mitako Tatatari's Cult Village Stream ZP",
+        "Zombie Police - Tatatari Mitako de Yinxi Cun Zhibo ZP",
+        "Zombie Police - Tatatari Mitako no Inshu-mura Haishin ZP",
+        "Zombie Police - 多多狸米塔子的因习村直播ZP",
+        "Zombie Police ~Linglie Shengxia de Xinnian~",
+        "Zombie Police ~Linglie Shengxia de Xinnian~ Demo",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~ Demo",
         "Zombie Police ～凛冽盛夏的新年～",
+        "Zombie Police ～凛冽盛夏的新年～ Demo",
         "Zombie Police: Midsummer Unhappy New Year",
         "Zombie Police: Midsummer Unhappy New Year Demo",
+        "ゾンビポリス - 多々狸ミタコの因習村配信ZP",
+        "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～",
+        "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～ Demo",
+        "僵尸刑警 ～凛冽盛夏的新年～"
+      ]
+    },
+    {
+      "steam": "5262850",
+      "bangumi": "730179",
+      "vndb": "v69051",
+      "names": [
+        "Zombie Police - Mitako Tatatari's Cult Village Stream ZP",
+        "Zombie Police - Tatatari Mitako de Yinxi Cun Zhibo ZP",
+        "Zombie Police - Tatatari Mitako no Inshu-mura Haishin ZP",
+        "Zombie Police - 多多狸米塔子的因习村直播ZP",
+        "Zombie Police ~Linglie Shengxia de Xinnian~",
+        "Zombie Police ~Linglie Shengxia de Xinnian~ Demo",
+        "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~",
+        "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~ Demo",
+        "Zombie Police ～凛冽盛夏的新年～",
+        "Zombie Police ～凛冽盛夏的新年～ Demo",
+        "Zombie Police: Midsummer Unhappy New Year",
+        "Zombie Police: Midsummer Unhappy New Year Demo",
+        "ゾンビポリス - 多々狸ミタコの因習村配信ZP",
         "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～",
         "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～ Demo",
         "僵尸刑警 ～凛冽盛夏的新年～"
@@ -413834,9 +414050,11 @@
         "Homerarete Nobiru SR Shoujo-tachi 2",
         "Homerarete Nobiru SR Shoujo-tachi 2 - Download Edition",
         "Homerarete Nobiru SR Shoujo-tachi 2 - Package Edition",
+        "Homerarete Nobiru SR Shoujo-tachi 2 - Trial Edition",
         "ホめられて伸びるＳＲ少女たち２",
         "ホめられて伸びるＳＲ少女たち２ ダウンロード版",
-        "ホめられて伸びるＳＲ少女たち２ パッケージ版"
+        "ホめられて伸びるＳＲ少女たち２ パッケージ版",
+        "ホめられて伸びるＳＲ少女たち２ 体験版"
       ]
     },
     {
@@ -414631,12 +414849,38 @@
       "vndb": "v69320",
       "names": [
         "ESTELLA - The Sin of Time -",
+        "ESTELLA - The Sin of Time - Demo",
         "ESTELLA -The Sin of Time-",
         "Estella - Toki no Tsumi -",
+        "Estella - Toki no Tsumi - Trial Edition",
         "Xingchen - Shi Zhi Zui -",
+        "Xingchen - Shi Zhi Zui - Trial Edition",
         "エステラ - 時ノ罪 -",
+        "エステラ - 時ノ罪 - 体験版",
         "星辰 - 时之罪 -",
-        "星辰 - 時之罪 -"
+        "星辰 - 时之罪 - 试玩版",
+        "星辰 - 時之罪 -",
+        "星辰 - 時之罪 - 試玩版"
+      ]
+    },
+    {
+      "steam": "4501100",
+      "bangumi": "708036",
+      "vndb": "v69320",
+      "names": [
+        "ESTELLA - The Sin of Time -",
+        "ESTELLA - The Sin of Time - Demo",
+        "ESTELLA -The Sin of Time-",
+        "Estella - Toki no Tsumi -",
+        "Estella - Toki no Tsumi - Trial Edition",
+        "Xingchen - Shi Zhi Zui -",
+        "Xingchen - Shi Zhi Zui - Trial Edition",
+        "エステラ - 時ノ罪 -",
+        "エステラ - 時ノ罪 - 体験版",
+        "星辰 - 时之罪 -",
+        "星辰 - 时之罪 - 试玩版",
+        "星辰 - 時之罪 -",
+        "星辰 - 時之罪 - 試玩版"
       ]
     },
     {
@@ -415920,7 +416164,9 @@
       "names": [
         "La Vie en Viande",
         "La Vie rn viande",
-        "ラ・ヴィ・アン・ヴィアンド"
+        "Rou Se Rensheng",
+        "ラ・ヴィ・アン・ヴィアンド",
+        "肉色人生"
       ]
     },
     {
@@ -419010,7 +419256,6 @@
         "Christian Mother",
         "Christian Mother - Demo",
         "Jidu Tu Muqin Christian Mother",
-        "クリスチャン・マザー",
         "基督徒母亲 Christian Mother"
       ]
     },
@@ -419022,7 +419267,6 @@
         "Christian Mother",
         "Christian Mother - Demo",
         "Jidu Tu Muqin Christian Mother",
-        "クリスチャン・マザー",
         "基督徒母亲 Christian Mother"
       ]
     },
@@ -419033,7 +419277,9 @@
       "names": [
         "Ousama Ren'ai - Mini Fandisc - Royal Sweet",
         "Ousama Ren'ai - Mini Fandisc - Royal Sweet - Deluxe Limited Edition",
+        "Ousama Ren'ai - Mini Fandisc - Royal Sweet - First Press Edition",
         "王様恋愛 ミニファンディスク ロイヤルスイート",
+        "王様恋愛 ミニファンディスク ロイヤルスイート 初回版",
         "王様恋愛 ミニファンディスク ロイヤルスイート 豪華限定版",
         "王様恋愛ミニファンディスク ロイヤルスイート"
       ]
@@ -419793,7 +420039,7 @@
       "bangumi": "",
       "vndb": "v71006",
       "names": [
-        "The Fiancée - Paths of Corruption"
+        "The Fiancée - Paths of Corruption v1.0"
       ]
     },
     {
@@ -419914,6 +420160,78 @@
       "vndb": "v71057",
       "names": [
         "Betrayed"
+      ]
+    },
+    {
+      "steam": "5575840",
+      "bangumi": "",
+      "vndb": "v71078",
+      "names": [
+        "Oloid"
+      ]
+    },
+    {
+      "steam": "5624220",
+      "bangumi": "",
+      "vndb": "v71087",
+      "names": [
+        "Lianse Siyi de Nüpu Shiguang",
+        "恋色四溢的女仆时光"
+      ]
+    },
+    {
+      "steam": "5542730",
+      "bangumi": "",
+      "vndb": "v71101",
+      "names": [
+        "Zhui Yu Fuhua de Chise Shennü",
+        "坠于浮华的赤色神女"
+      ]
+    },
+    {
+      "steam": "5595080",
+      "bangumi": "",
+      "vndb": "v71102",
+      "names": [
+        "QA · Soulbloom Beyond",
+        "Shigou · Hanabana no Soto",
+        "Sihe · Fanhua zhi Wai",
+        "四合 · 繁花之外",
+        "四合 · 花々ノ外"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "729314",
+      "vndb": "v71104",
+      "names": [
+        "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~",
+        "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Download Deluxe Edition",
+        "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Download Edition",
+        "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Package Edition",
+        "こっくりさん",
+        "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～",
+        "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ ダウンロード版",
+        "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ ダウンロード豪華版",
+        "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ パッケージ版"
+      ]
+    },
+    {
+      "steam": "4706440",
+      "bangumi": "726434",
+      "vndb": "v71124",
+      "names": [
+        "Cyrurgia",
+        "Cyrurgia - Demo"
+      ]
+    },
+    {
+      "steam": "5587580",
+      "bangumi": "726434",
+      "vndb": "v71124",
+      "names": [
+        "Cyrurgia",
+        "Cyrurgia - Demo"
       ]
     }
   ]
