@@ -206,6 +206,7 @@
         "Little Busters! English Edition",
         "Little Busters! English Edition - Restoration Patch",
         "Little Busters! English Edition Decropper",
+        "Little Busters! English Edition — Uncensored H-Scene Patch with Chinese Localization",
         "Little Busters! Home Run Standard Edition",
         "Little Busters! Memorial Edition",
         "Little Busters! Perfect Edition - TV Anime Commemorative Edition",
@@ -238,6 +239,7 @@
         "Little Busters! English Edition",
         "Little Busters! English Edition - Restoration Patch",
         "Little Busters! English Edition Decropper",
+        "Little Busters! English Edition — Uncensored H-Scene Patch with Chinese Localization",
         "Little Busters! Home Run Standard Edition",
         "Little Busters! Memorial Edition",
         "Little Busters! Perfect Edition - TV Anime Commemorative Edition",
@@ -384,6 +386,7 @@
       "vndb": "v11",
       "names": [
         "FSN",
+        "Fate stay night Remastered Restoration",
         "Fate/Stay Night",
         "Fate/Stay Night - A New Translation",
         "Fate/Stay Night - DVD Edition",
@@ -418,6 +421,7 @@
       "bangumi": "478369",
       "vndb": "v11",
       "names": [
+        "Fate stay night Remastered Restoration",
         "Fate/Stay Night",
         "Fate/Stay Night - A New Translation",
         "Fate/Stay Night - DVD Edition",
@@ -1106,6 +1110,7 @@
       "names": [
         "Gimai - Hitomi",
         "Gimai - Hitomi - Download Edition",
+        "Gimai - Hitomi - Uncensored Patch",
         "Hitomi - My Stepsister",
         "Hitomi -My Stepsister-",
         "Hitomi -My Stepsister- Download Edition",
@@ -1785,7 +1790,6 @@
       "names": [
         "Bi An Zhi Meng",
         "Mukou no Yume",
-        "Mukou no yume",
         "Visions from the Other Side",
         "向日の夢",
         "彼岸之梦"
@@ -3578,6 +3582,7 @@
         "Pururun Café - Download Edition",
         "Pururun Café - Net Connection Edition",
         "Pururun Café - Regular Edition",
+        "Pururun Café - Uncensored Patch",
         "ぷるるんカフェ",
         "ぷるるんカフェ ネット接続版",
         "ぷるるんカフェ 通常版",
@@ -3864,6 +3869,7 @@
         "Come See Me Tonight 2 - Download Edition",
         "Come See Me Tonight 2 - Package Edition",
         "Watashi ni Kon'ya Ai ni Kite 2 ~Oyome-san wa Hime Miko~",
+        "Watashi ni Kon'ya Ai ni Kite 2 ~Oyome-san wa Hime Miko~ - Uncensored Patch",
         "Watashi ni Kon'ya Ai ni Kite 2 ~Oyome-san wa Hime Miko~ Download Edition",
         "Watashi ni Kon'ya Ai ni Kite 2 ~Oyome-san wa Hime Miko~ Limited Edition",
         "Watashi ni Kon'ya Ai ni Kite 2 ~Oyome-san wa Hime Miko~ Regular Edition",
@@ -4082,7 +4088,6 @@
         "Kuro no Tsuki - Download Edition",
         "Kuro no Tsuki ~ Darkness of the Moon",
         "くろのつき",
-        "苍黑之月",
         "蒼黒の月",
         "蒼黒の月 ダウンロード版"
       ]
@@ -4398,6 +4403,7 @@
         "Cosplay Fetish Academy - Package Edition",
         "Seiai Gakuen Fechika",
         "Seiai Gakuen Fechika - Download Edition",
+        "Seiai Gakuen Fechika - Uncensored Patch",
         "性愛学園ふぇち科"
       ]
     },
@@ -4726,7 +4732,11 @@
       "vndb": "v173",
       "names": [
         "Majo no Ocha Kai",
-        "魔女のお茶会"
+        "Majo no Ocha Kai - Trial Edition",
+        "Majo no Ocha Kai - Trial Edition 2",
+        "魔女のお茶会",
+        "魔女のお茶会 体験版",
+        "魔女のお茶会 体験版 2"
       ]
     },
     {
@@ -7702,7 +7712,7 @@
       "vndb": "v328",
       "names": [
         "GADGET",
-        "Gadget - Download Edition",
+        "GADGET - Download Edition",
         "ガジェット",
         "ガジェット ダウンロード版"
       ]
@@ -9881,12 +9891,16 @@
       "vndb": "v470",
       "names": [
         "Biniku no Kaori ~Netori Netorare Yari Yarare~",
+        "Biniku no Kaori ~Netori Netorare Yari Yarare~ - Keyboard Support",
         "Biniku no Kaori ~Netori Netorare Yari Yarare~ Windows 10 Support",
         "Meirou zhi Xiang",
+        "Meirou zhi Xiang - Keyboard Support",
         "Scent of Seductive Flesh",
         "媚肉の香り～ネトリネトラレヤリヤラレ～",
+        "媚肉の香り～ネトリネトラレヤリヤラレ～ - Keyboard Support",
         "媚肉の香り～ネトリネトラレヤリヤラレ～【Windows10対応】",
-        "媚肉之香"
+        "媚肉之香",
+        "媚肉之香 - Keyboard Support"
       ]
     },
     {
@@ -12081,6 +12095,7 @@
       "names": [
         "Liar-soft Selection 04 - SEVEN-BRIDGE",
         "Liar-soft Selection 04 SEVEN-BRIDGE～セブンブリッジ～",
+        "SEVEN BRIDGE",
         "SEVEN-BRIDGE",
         "SEVEN-BRIDGE - Download Edition",
         "SEVEN-BRIDGE - Trial Edition",
@@ -12361,12 +12376,12 @@
       "bangumi": "99078",
       "vndb": "v616",
       "names": [
+        "BIFRONTE ~Kugaitou Kitan~",
         "BIFRONTE ~Kugaitou Kitan~ Download Edition",
+        "BIFRONTE~Kugaitou Kitan~ Package Edition",
         "BIFRONTE～公界島奇譚～",
         "BIFRONTE～公界島奇譚～ ダウンロード版",
-        "BIFRONTE～公界島奇譚～ パッケージ版",
-        "Bifronte ~Kugaitou Kitan~",
-        "Bifronte ~Kugaitou Kitan~ Package Edition"
+        "BIFRONTE～公界島奇譚～ パッケージ版"
       ]
     },
     {
@@ -14468,10 +14483,12 @@
       "vndb": "v759",
       "names": [
         "Time Leap",
+        "Time Leap (TECH GIAN 2008 January Issue)",
         "Time Leap - Download Edition",
         "Time Leap - Regular Edition",
         "Time Leap - Special Limited Edition",
         "タイムリープ",
+        "タイムリープ  (TECH GIAN 2008年1月号付録)",
         "タイムリープ ダウンロード版",
         "タイムリープ 特別限定版",
         "タイムリープ 通常版"
@@ -14511,11 +14528,13 @@
       "bangumi": "67422",
       "vndb": "v762",
       "names": [
+        "Megachu! (TECH GIAN 2006 August Issue)",
         "Megachu! - Download Edition",
         "Megachu! - First Press Limited Edition",
         "Megachu! - Regular Edition",
         "Megachu! -Megamisama Chuuihou-",
         "めがちゅ めがみさまちゅういほう",
+        "めがちゅ! (TECH GIAN 2006年8月号付録)",
         "めがちゅ! -Megamisama Chuuihou-",
         "めがちゅ! ダウンロード版",
         "めがちゅ！ 初回限定版",
@@ -14558,7 +14577,6 @@
       "vndb": "v765",
       "names": [
         "Gongzhu Lianren",
-        "Princess Lover",
         "Princess Lover!",
         "Princess Lover! - Download Edition",
         "Princess Lover! - First Press Edition",
@@ -17003,6 +17021,7 @@
       "names": [
         "Goshujin-sama Da~isuki",
         "Goshujin-sama Da~isuki - Download Edition",
+        "Goshujin-sama Da~isuki - Uncensored Patch",
         "Nexton Best Series - Goshujin-sama Da~isuki",
         "We Love Master!",
         "We Love Master! - Download Edition",
@@ -17225,10 +17244,12 @@
       "names": [
         "VIPER -F40-",
         "VIPER Classic Collection: VIPER-F40",
+        "VIPER F40 デモCD-ROM",
         "VIPER-F40",
         "VIPER-F40 ダウンロード版",
         "Viper Classic Collection: Viper-F40",
         "Viper-F40",
+        "Viper-F40 - Demo CD-ROM",
         "Viper-F40 - Early Edition",
         "Viper-F40 Download Edition"
       ]
@@ -19861,6 +19882,7 @@
         "Kikouyoku Senki Tenkuu no Yumina - Deluxe Special Edition",
         "Kikouyoku Senki Tenkuu no Yumina - Low Price Edition",
         "Kikouyoku Senki Tenkuu no Yumina - Regular Edition",
+        "Kikouyoku Senki Tenkuu no Yumina - Uncensored Patch",
         "Tenkuu no Yumina - Battle Demo",
         "Tenkuu no Yumina - Trial Edition",
         "Yumina the Ethereal",
@@ -20059,6 +20081,7 @@
         "Omoide ni Kawaru Kimi ~Memories Off~",
         "Omoide ni Kawaru Kimi ~Memories Off~ (Ren'ai Game Selection)",
         "Omoide ni Kawaru Kimi ~Memories Off~ - Download Edition",
+        "Omoide ni Kawaru-Kimi ~Memories Off~",
         "Xiang Jun: Qiu zhi Huiyi",
         "おもいでにかわるきみ 〜メモリーズオフ〜",
         "变成回忆的你～告别回忆～",
@@ -21950,6 +21973,7 @@
       "bangumi": "955",
       "vndb": "v1299",
       "names": [
+        "428 Shibuya Scramble - Japanese Patch",
         "428 ~Bei Fengsuo de Segu~",
         "428 ~Fuusa Sareta Shibuya de~",
         "428 〜封鎖された渋谷で〜",
@@ -21967,6 +21991,7 @@
       "bangumi": "955",
       "vndb": "v1299",
       "names": [
+        "428 Shibuya Scramble - Japanese Patch",
         "428 ~Bei Fengsuo de Segu~",
         "428 ~Fuusa Sareta Shibuya de~",
         "428 〜封鎖された渋谷で〜",
@@ -23209,8 +23234,8 @@
         "Clover Heart’s append disc TOYつめちゃいましたっ",
         "Clover Heart’s append disc TOYつめちゃいましたっ ダウンロード版",
         "Jiao Gei Wo Lian'an de Mijue",
+        "Koi no Recipe, Oshiemasu",
         "TOYつめちゃいましたっ",
-        "Toy Tsumechaimashita!",
         "恋のレシピ、教えます",
         "教给我恋爱的秘诀"
       ]
@@ -23679,9 +23704,13 @@
       "names": [
         "Guichu Yanjing",
         "Kichiku Megane",
+        "Kichiku Megane - First Press Limited Edition",
+        "Kichiku Megane - Regular Edition",
         "Kichiku Megane - Web Trial Edition",
         "鬼畜眼鏡",
         "鬼畜眼鏡 WEB体験版",
+        "鬼畜眼鏡 初回限定版",
+        "鬼畜眼鏡 通常版",
         "鬼畜眼镜"
       ]
     },
@@ -24180,8 +24209,12 @@
         "Mama LOVE",
         "Mama Love",
         "Mama Love - Low Price Edition",
+        "Mama Love - VANSQUISH [Trial Edition & Demo CD",
+        "Mama Love - WEB Trial Edition",
         "ままらぶ",
         "ままらぶ 廉価版",
+        "ままらぶ ＷＥＢ体験版",
+        "ままらぶ・VANQUISH [体験版＆デモCD]",
         "妈妈 LOVE",
         "妈妈LOVE"
       ]
@@ -25658,8 +25691,7 @@
       "bangumi": "16338",
       "vndb": "v1568",
       "names": [
-        "MOON CHILDe",
-        "Moon Childe"
+        "MOON CHILDe"
       ]
     },
     {
@@ -27794,6 +27826,7 @@
         "Owarinaki Natsu, Towa Naru Shirabe - Download Edition",
         "Owarinaki Natsu, Towa Naru Shirabe - First Press Edition",
         "Owarinaki Natsu, Towa Naru Shirabe - Trial Edition",
+        "无尽之夏永恒旋律",
         "終わりなき夏 永遠なる音律",
         "終わりなき夏 永遠なる音律 ダウンロード版",
         "終わりなき夏 永遠なる音律 体験版",
@@ -32542,10 +32575,10 @@
       "bangumi": "503785",
       "vndb": "v2117",
       "names": [
+        "CAST! -Private Heroine-",
         "CAST! -プライベートヒロイン-",
         "CAST！-プライベートヒロイン-",
         "CAST！-プライベートヒロイン- ダウンロード版",
-        "Cast! -Private Heroine-",
         "Cast! -Private Heroine- Download Edition"
       ]
     },
@@ -35181,6 +35214,7 @@
         "Escalation ~Kuruai no Fugue~ Download Edition",
         "Escalation ~Kuruai no Fugue~ Package Edition",
         "Escalation ~Kyouai no Fugue~",
+        "Escalation ~Kyouai no Fugue~ - Uncensored Patch",
         "エスカレーション 狂愛のフーガ",
         "エスカレーション～狂愛のフーガ～",
         "エスカレーション～狂愛のフーガ～ ダウンロード版",
@@ -35686,8 +35720,10 @@
         "Kawarazaki-ke no Ichizoku",
         "Kawarazaki-ke no Ichizoku - Trial Edition",
         "Kawarazaki-ke no Ichizoku - Windows 10 Support",
+        "Kawarazaki-ke no Ichizoku HD",
         "河原崎家の一族",
         "河原崎家の一族 体験版",
+        "河原崎家の一族HD",
         "河原崎家の一族【Windows10対応】",
         "河原崎家的一族",
         "河原崎家的一族1"
@@ -39098,6 +39134,7 @@
         "My girlfriend is the PRESIDENT.",
         "Osananajimi wa Daitouryou ~My girlfriend is the President.~",
         "Osananajimi wa Daitouryou: My girlfriend is the PRESIDENT.",
+        "Osananajimi wa Daitouryou: My girlfriend is the PRESIDENT. - Uncensored Patch",
         "Osananajimi wa Daitouryou: My girlfriend is the President. - Download Edition",
         "Osananajimi wa Daitouryou: My girlfriend is the President. - First Press Limited Edition",
         "Osananajimi wa Daitouryou: My girlfriend is the President. - Trial Edition",
@@ -39107,6 +39144,7 @@
         "幼なじみは大統領 My girlfriend is the PRESIDENT. ダウンロード版",
         "幼なじみは大統領 My girlfriend is the PRESIDENT. 体験版",
         "幼なじみは大統領 My girlfriend is the PRESIDENT. 初回限定版",
+        "幼なじみは大統領 My girlfriend is the PRESIDENT. 无码补丁",
         "幼驯染成了大总统",
         "幼驯染是大总统"
       ]
@@ -40101,6 +40139,7 @@
       "vndb": "v2709",
       "names": [
         "EVE ZERO",
+        "EVE ZERO ~Ark of the Matter~ Director's Cut",
         "EVE ZERO 〜ark of the matter〜",
         "EVE ZERO ～ark of the matter～ CD-ROM版",
         "EVE ZERO ～ark of the matter～ DVD-ROM版",
@@ -45347,6 +45386,7 @@
         "Meihao de Meiyitian ~Bulianxu Cunzai~",
         "Meihao de Meiyitian~Bulianxu Cunzai~Full Voice HD Edition",
         "Subarashiki Hibi ~Furenzoku Sonzai~",
+        "Subarashiki Hibi ~Furenzoku Sonzai~ - Knockin' on Heavens Door Choice Patch",
         "Subarashiki Hibi ~Furenzoku Sonzai~ - Knockin' on Heavens Door Patch",
         "Subarashiki Hibi ~Furenzoku Sonzai~ - VRChat World",
         "Subarashiki Hibi ~Furenzoku Sonzai~ 15th Anniversary Edition",
@@ -45393,6 +45433,7 @@
         "Meihao de Meiyitian ~Bulianxu Cunzai~",
         "Meihao de Meiyitian~Bulianxu Cunzai~Full Voice HD Edition",
         "Subarashiki Hibi ~Furenzoku Sonzai~",
+        "Subarashiki Hibi ~Furenzoku Sonzai~ - Knockin' on Heavens Door Choice Patch",
         "Subarashiki Hibi ~Furenzoku Sonzai~ - Knockin' on Heavens Door Patch",
         "Subarashiki Hibi ~Furenzoku Sonzai~ - VRChat World",
         "Subarashiki Hibi ~Furenzoku Sonzai~ 15th Anniversary Edition",
@@ -46621,6 +46662,7 @@
       "names": [
         "Pugongying Nühai",
         "The Dandelion Girl",
+        "The Dandelion Girl: Definitive Edition",
         "The Dandelion Girl: Don't You Remember Me?",
         "蒲公英女孩"
       ]
@@ -49069,8 +49111,7 @@
         "Aoi no Kokuin ~BLUE TEMPEST~",
         "Aoi no Kokuin ~Blue Tempest~ Remastered Edition",
         "蒼の刻印〜BLUE TEMPEST〜（リマスター版）",
-        "蒼の刻印～BLUE TEMPEST～",
-        "蒼之刻印～BLUE TEMPEST～"
+        "蒼の刻印～BLUE TEMPEST～"
       ]
     },
     {
@@ -50958,7 +50999,8 @@
       "bangumi": "",
       "vndb": "v3696",
       "names": [
-        "My Merry May"
+        "My Merry May",
+        "My Merry May Ren'Py Port"
       ]
     },
     {
@@ -54960,9 +55002,13 @@
         "Kurutta Kajitsu",
         "Kurutta Kajitsu - BEEP Limited Edition",
         "Kurutta Kajitsu - Download Edition",
-        "Kurutta Kajitsu Line Fix",
+        "Kurutta Kajitsu - Line Fix",
+        "Kurutta Kajitsu - SD Card Edition - Regular Edition",
+        "Kurutta Kajitsu - SD Card Edition - Special Edition",
         "狂った果実",
         "狂った果実 BEEP限定版",
+        "狂った果実 SDカード版 特装版",
+        "狂った果実 SDカード版 通常版",
         "狂った果実 ダウンロード版",
         "疯狂的果实",
         "疯狂的果实 下载版"
@@ -61448,6 +61494,7 @@
       "bangumi": "98972",
       "vndb": "v4691",
       "names": [
+        "LUST ~Saiin Joutai~",
         "LUST～催淫常態～",
         "LUST～催淫常態～ ダウンロード版",
         "Lust ~Saiin Joutai~",
@@ -61642,6 +61689,15 @@
         "Himitsu no Hanazono",
         "The Secret Garden",
         "秘密の花園"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "734738",
+      "vndb": "v4717",
+      "names": [
+        "J-Thunder",
+        "J・サンダー"
       ]
     },
     {
@@ -62382,7 +62438,7 @@
       "names": [
         "Lolikko Kunoichi Midara Ninpouchou",
         "Lolikko Kunoichi Midara Ninpouchou - Download Edition",
-        "Lolikko Kunoichi Midara Ninpouchou - Highlight Collection",
+        "Lolikko Kunoichi Midara Ninpouchou - Highlights Collection",
         "Lolikko Kunoichi Midara Ninpouchou - Package Edition",
         "ロリっ娘くのいち 淫ら忍法帳",
         "ロリっ娘くのいち 淫ら忍法帳 ダウンロード版",
@@ -62397,7 +62453,7 @@
       "names": [
         "Lolipara! ~Osanaki Sei no Hanazono~",
         "Lolipara! ~Osanaki Sei no Hanazono~ Download Edition",
-        "Lolipara! ~Osanaki Sei no Hanazono~ Highlight Collection",
+        "Lolipara! ~Osanaki Sei no Hanazono~ Highlights Collection",
         "Lolipara! ~Osanaki Sei no Hanazono~ Package Edition",
         "ろりぱら!～幼き性の花園～ハイライト全集",
         "ろりぱら！ ～幼き性の花園～",
@@ -63838,12 +63894,15 @@
       "bangumi": "268611",
       "vndb": "v4897",
       "names": [
+        "Hentai Akira-kun to Kenage na Midori-chan Vanish!",
+        "Hentai Akira-kun to Kenage na Midori-chan Vanish! - Download Edition",
         "Hentai Akira-kun to Kenage na Midori-chan ~Daisuki na Onii-chan no Tame Da mon...~",
         "Hentai Akira-kun to Kenage na Midori-chan ~Daisuki na Onii-chan no Tame Da mon...~ Download Edition",
-        "Hentai Akira-kun to Kenage na Midori-chan ~Daisuki na Onii-chan no Tame Da mon...~ Package Edition",
+        "Hentai Akira-kun to Kenage na Midori-chan ~Daisuki na Onii-chan no Tame Da mon...~ First Press Limited Package Edition",
+        "変態彰くんと健気なみどりちゃん バニッシュ！",
         "変態彰くんと健気なみどりちゃん ～大好きなお兄ちゃんのためだもん…～",
         "変態彰くんと健気なみどりちゃん ～大好きなお兄ちゃんのためだもん…～ ダウンロード版",
-        "変態彰くんと健気なみどりちゃん ～大好きなお兄ちゃんのためだもん…～ パッケージ版",
+        "変態彰くんと健気なみどりちゃん ～大好きなお兄ちゃんのためだもん…～ 初回限定パッケージ版",
         "変態彰くんと健気なみどりちゃん～大好きなお兄ちゃんのためだもん…～"
       ]
     },
@@ -64096,6 +64155,7 @@
       "bangumi": "24955",
       "vndb": "v4918",
       "names": [
+        "Lucky Dog1+ Bad egg",
         "Lucky dog1+badegg",
         "Luckydog1+bad egg",
         "Luckydog1+bad egg - Trial Edition",
@@ -64720,12 +64780,14 @@
         "My Girlfriend is the President Fan Disc - Package Edition",
         "My Girlfriend is the President Fandisc",
         "Osananajimi wa Daitouryou: My girlfriend is the PRESIDENT. Fandisc",
+        "Osananajimi wa Daitouryou: My girlfriend is the PRESIDENT. Fandisc - Uncensored Patch",
         "Osananajimi wa Daitouryou: My girlfriend is the President. Fandisc",
         "Osananajimi wa Daitouryou: My girlfriend is the President. Fandisc - Download Edition",
         "Osananajimi wa Daitouryou: My girlfriend is the President. Fandisc Comiket Edition",
         "幼なじみは大統領 My girlfriend is the PRESIDENT. ファンディスク",
         "幼なじみは大統領 My girlfriend is the PRESIDENT. ファンディスク コミケ版",
-        "幼なじみは大統領 My girlfriend is the PRESIDENT. ファンディスク ダウンロード版"
+        "幼なじみは大統領 My girlfriend is the PRESIDENT. ファンディスク ダウンロード版",
+        "幼なじみは大統領 My girlfriend is the PRESIDENT. ファンディスク 无码补丁"
       ]
     },
     {
@@ -67854,6 +67916,7 @@
       "bangumi": "220711",
       "vndb": "v5272",
       "names": [
+        "Senpai - Oppai - Kako ni Modori Pai ~Ano Hi, Ano Toki, SEX Shiteokeba Yokatta~",
         "Senpai - Oppai - Kako ni Modori Pai ~Ano Hi, Ano Toki, Sex Shiteokeba Yokatta~",
         "Senpai - Oppai - Kako ni Modori Pai ~Ano Hi, Ano Toki, Sex Shiteokeba Yokatta~ Windows 10 Support Edition",
         "先パイ・乙パイ・過去に戻りパイ～あの日、あの時、SEXしておけば良かった～",
@@ -68157,6 +68220,7 @@
         "Imouto Paradise! ~Onii-chan to Gonin no Imouto no Ecchi Shimakuri na Mainichi~ - H Anime Enhanced Edition - Download Edition",
         "Imouto Paradise! ~Onii-chan to Gonin no Imouto no Ecchi Shimakuri na Mainichi~ - H Anime Enhanced Edition - Package Edition",
         "Imouto Paradise! ~Onii-chan to Gonin no Imouto no Ecchi Shimakuri na Mainichi~ - Package Edition",
+        "Imouto Paradise! ~Onii-chan to Gonin no Imouto no Ecchi Shimakuri na Mainichi~ - Uncensored Patch",
         "Imouto Paradise! ~Onii-chan to Gonin no Imouto no Ecchi Shimakuri na Mainichi~ Trial Edition",
         "妹ぱらだいす！～お兄ちゃんと5人の妹のエッチしまくりな毎日～",
         "妹ぱらだいす！～お兄ちゃんと5人の妹のエッチしまくりな毎日～ Hアニメ増量版  ダウンロード版",
@@ -69162,7 +69226,11 @@
       "vndb": "v5407",
       "names": [
         "Toratora -Trouble Travel-",
-        "とらとら -Trouble Travel-"
+        "Toratora -Trouble Travel- Download Edition",
+        "Toratora -Trouble Travel- Package Edition",
+        "とらとら -Trouble Travel-",
+        "とらとら -Trouble Travel- ダウンロード版",
+        "とらとら -Trouble Travel- パッケージ版"
       ]
     },
     {
@@ -74024,16 +74092,6 @@
         "百合の花恋愛事情～倒錯したピュア・ラブストーリー～",
         "百合の花恋愛事情～倒錯したピュア・ラブストーリー～ ダウンロード版",
         "百合の花恋愛事情～倒錯したピュア・ラブストーリー～ パッケージ版"
-      ]
-    },
-    {
-      "steam": "",
-      "bangumi": "268606",
-      "vndb": "v5878",
-      "names": [
-        "Hentai Akira-kun to Kenage na Midori-chan Vanish!",
-        "Hentai Akira-kun to Kenage na Midori-chan Vanish! - Download Edition",
-        "変態彰くんと健気なみどりちゃん バニッシュ！"
       ]
     },
     {
@@ -79304,7 +79362,7 @@
       "names": [
         "Natsuyasumi Dayo! Oyakodon ~Mama mo Issho ni Vacance Nikki~",
         "Natsuyasumi Dayo! Oyakodon ~Mama mo Issho ni Vacance Nikki~ Download Edition",
-        "Natsuyasumi Dayo! Oyakodon ~Mama mo Issho ni Vacance Nikki~ Highlight Collection",
+        "Natsuyasumi Dayo! Oyakodon ~Mama mo Issho ni Vacance Nikki~ Highlights Collection",
         "Natsuyasumi Dayo! Oyakodon ~Mama mo Issho ni Vacance Nikki~ Package Edition",
         "夏休みだよ！親子丼 ～ママも一緒にバカンス日記～",
         "夏休みだよ！親子丼 ～ママも一緒にバカンス日記～ ダウンロード版",
@@ -89468,7 +89526,7 @@
       "bangumi": "591218",
       "vndb": "v7243",
       "names": [
-        "Shiyouzumi ~Condom~",
+        "Shiyouzumi ~CONDOM~",
         "Shiyouzumi ~Condom~ First Press Edition",
         "Shiyouzumi ~Condom~ Regular Edition",
         "使用済 ～CONDOM～",
@@ -91230,6 +91288,7 @@
       "bangumi": "229678",
       "vndb": "v7417",
       "names": [
+        "To Rape My Friend's Mother",
         "Tomodachi no Haha o Okasu To Iu Koto - Download Edition",
         "Tomodachi no Haha o Okasu To Iu Koto - Package Edition",
         "Tomodachi no Haha o Okasu to Iu Koto",
@@ -92462,7 +92521,8 @@
         "好きなものは好きだからしょうがない!! -TARGET†NIGHTS-",
         "好きなものは好きだからしょうがない!! − TARGET † NIGHTS −",
         "好きなものは好きだからしょうがない!! − TARGET † NIGHTS − ダウンロード版",
-        "好きなものは好きだからしょうがない!! − TARGET † NIGHTS −メモリアルエディション"
+        "好きなものは好きだからしょうがない!! − TARGET † NIGHTS −メモリアルエディション",
+        "好きなものは好きだからしょうがない！！ − TARGET † NIGHTS −"
       ]
     },
     {
@@ -92477,7 +92537,8 @@
         "好きなものは好きだからしょうがない!! 3 -RAIN-",
         "好きなものは好きだからしょうがない!! −・RAIN・−",
         "好きなものは好きだからしょうがない!! −・RAIN・− ダウンロード版",
-        "好きなものは好きだからしょうがない!! −・RAIN・− メモリアルエディション"
+        "好きなものは好きだからしょうがない!! −・RAIN・− メモリアルエディション",
+        "好きなものは好きだからしょうがない！！ −・RAIN・−"
       ]
     },
     {
@@ -92491,12 +92552,12 @@
         "Suki na Mono wa Suki Dakara Shouganai!! + White Flower + Memorial Edition",
         "Suki na Mono wa Suki Dakara Shouganai!! + White Flower + Regular Edition",
         "喜欢就是喜欢 4",
-        "好きなものは好きだからしょうがない!! + White Flower +",
         "好きなものは好きだからしょうがない!! + White Flower + ダウンロード版",
         "好きなものは好きだからしょうがない!! + White Flower + メモリアルエディション",
         "好きなものは好きだからしょうがない!! + White Flower＋ 通常版",
         "好きなものは好きだからしょうがない!! + White Flower＋ 限定BOX版",
-        "好きなものは好きだからしょうがない!! +White Flower+"
+        "好きなものは好きだからしょうがない!! +White Flower+",
+        "好きなものは好きだからしょうがない！！ + White Flower +"
       ]
     },
     {
@@ -95005,6 +95066,7 @@
       "bangumi": "226888",
       "vndb": "v7783",
       "names": [
+        "Assault Battle Royale",
         "Ryoujoku Battle Royale",
         "Ryoujoku Battle Royale - Download Edition",
         "Ryoujoku Battle Royale - Package Edition",
@@ -95135,6 +95197,7 @@
         "Otome ga Tsumugu Koi no Canvas - Trial Edition",
         "Shaonv Bianzhi Ai de Huabu",
         "YU Ni Gong Zhi Ai de Huajuan",
+        "与你共织爱的画卷",
         "乙女が紡ぐ恋のキャンバス",
         "乙女が紡ぐ恋のキャンバス ダウンロード版",
         "乙女が紡ぐ恋のキャンバス 体験版",
@@ -104839,7 +104902,11 @@
       "names": [
         "Hacchake Ayayo-san",
         "Hacchake Ayayo-san - Download Edition",
+        "Hacchake Ayayo-san - SD Card Edition",
+        "Hacchake Ayayo-san For X68000 - SD Card Edition",
         "はっちゃけあやよさん",
+        "はっちゃけあやよさん  SDカード版",
+        "はっちゃけあやよさん For X68000 - SDカード版",
         "はっちゃけあやよさん ダウンロード版",
         "调皮的绫代小姐"
       ]
@@ -104912,8 +104979,8 @@
         "Princess Evangile W Happiness - 18+ Patch",
         "Princess Evangile W Happiness - All-ages Edition",
         "Princess Evangile W Happiness - Download Edition",
+        "Princess Evangile W Happiness - First Print Edition",
         "Princess Evangile W Happiness - Mosaic Restoration Patch",
-        "Princess Evangile W Happiness - Package Edition",
         "Princess Evangile ～W Happiness～"
       ]
     },
@@ -106154,6 +106221,15 @@
     },
     {
       "steam": "",
+      "bangumi": "735249",
+      "vndb": "v9060",
+      "names": [
+        "Ripple Cafe",
+        "リップルカフェ"
+      ]
+    },
+    {
+      "steam": "",
       "bangumi": "325016",
       "vndb": "v9061",
       "names": [
@@ -106193,6 +106269,7 @@
       "vndb": "v9065",
       "names": [
         "Ryouki no Ori",
+        "Ryōki no Ori",
         "The Original Pictures of Ryouki no Ori",
         "ザ・オリジナル・ピクチャーズ・オブ 猟奇の檻",
         "猟奇の檻"
@@ -106379,8 +106456,7 @@
         "Silent Mobius",
         "Silent Mobius - Case: Titanic Reproduction",
         "Silent Mobius Case: Titanic",
-        "サイレントメビウス",
-        "魔法阵都市：无声之丧日"
+        "サイレントメビウス"
       ]
     },
     {
@@ -106689,6 +106765,15 @@
         "第4のユニット2",
         "第四单位二",
         "第４のユニット２"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735666",
+      "vndb": "v9119",
+      "names": [
+        "The Ooya-san - Tamattemasu yo! Yachin ga!?",
+        "ザ・大家さん たまってますよ！家賃が！？"
       ]
     },
     {
@@ -107251,22 +107336,59 @@
         "Chun Kai, Yi Yaoyao.",
         "Chunkai, Yi Yaoyao.",
         "Cên Hoi, Yi Yiuyiu.",
+        "Harukuru HD. - Spring has come true? - Censored Edition",
+        "Harukuru HD. - Spring has come true? - Uncut DLC",
         "Harukuru. - Spring has come true?",
         "Harukuru. - Spring has come true? -",
         "Harukuru. - Spring has come true? - Censored Edition",
-        "Harukuru. - Spring has come true? - Uncut DLC",
         "Harumade, Kururu.",
         "Harumade, Kururu. - Download Edition",
         "Harumade, Kururu. - Spring has come true? - Censored Edition",
         "Harumade, Kururu. - Spring has come true? - Uncut DLC",
         "Harumade, Kururu. - Trial Edition",
         "Harumade, Kururu. - Trial Edition Version 2",
+        "はるまで、くるるHD。- Spring has come true? - Censored Edition",
+        "はるまで、くるるHD。- Spring has come true? - Uncut DLC",
         "はるまで、くるる。",
         "はるまで、くるる。 DL版",
         "はるまで、くるる。 体験版",
         "はるまで、くるる。 体験版 2",
         "はるまで、くるる。- Spring has come true? - Censored Edition",
-        "はるまで、くるる。- Spring has come true? - Uncut DLC",
+        "春开，意遥遥。",
+        "春日圆滚滚",
+        "春日远遥遥",
+        "春滚滚",
+        "春開，意遙遙。",
+        "直到春天到来",
+        "轮转至此，待春临。"
+      ]
+    },
+    {
+      "steam": "4452870",
+      "bangumi": "29484",
+      "vndb": "v9198",
+      "names": [
+        "Chun Kai, Yi Yaoyao.",
+        "Chunkai, Yi Yaoyao.",
+        "Cên Hoi, Yi Yiuyiu.",
+        "Harukuru HD. - Spring has come true? - Censored Edition",
+        "Harukuru HD. - Spring has come true? - Uncut DLC",
+        "Harukuru. - Spring has come true?",
+        "Harukuru. - Spring has come true? -",
+        "Harukuru. - Spring has come true? - Censored Edition",
+        "Harumade, Kururu.",
+        "Harumade, Kururu. - Download Edition",
+        "Harumade, Kururu. - Spring has come true? - Censored Edition",
+        "Harumade, Kururu. - Spring has come true? - Uncut DLC",
+        "Harumade, Kururu. - Trial Edition",
+        "Harumade, Kururu. - Trial Edition Version 2",
+        "はるまで、くるるHD。- Spring has come true? - Censored Edition",
+        "はるまで、くるるHD。- Spring has come true? - Uncut DLC",
+        "はるまで、くるる。",
+        "はるまで、くるる。 DL版",
+        "はるまで、くるる。 体験版",
+        "はるまで、くるる。 体験版 2",
+        "はるまで、くるる。- Spring has come true? - Censored Edition",
         "春开，意遥遥。",
         "春日圆滚滚",
         "春日远遥遥",
@@ -108148,6 +108270,15 @@
     },
     {
       "steam": "",
+      "bangumi": "734993",
+      "vndb": "v9390",
+      "names": [
+        "Lonely Heart",
+        "ロンリーハート"
+      ]
+    },
+    {
+      "steam": "",
       "bangumi": "654735",
       "vndb": "v9391",
       "names": [
@@ -108724,7 +108855,7 @@
       "bangumi": "688372",
       "vndb": "v9470",
       "names": [
-        "Loliventure no Shiro",
+        "Genmu no Shiro",
         "ゲンムノシロ",
         "幻夢の城"
       ]
@@ -108927,6 +109058,15 @@
         "Moon Princess Legend",
         "Shin Taketori Monogatari",
         "新竹取物語"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "734646",
+      "vndb": "v9518",
+      "names": [
+        "Shiro Densetsu",
+        "白伝説"
       ]
     },
     {
@@ -109888,7 +110028,9 @@
         "Burugeteki Datsui Shougi Revolutions 4th Part",
         "Burugeteki Datsui Shougi Revolutions 5th Part",
         "Burugeteki Datsui Shougi Revolutions 6th (Final) Part",
+        "NukiColle vol.98 - Burugeteki Datsui Shougi - Standard Edition",
         "Nukicolle vol.98 - Burugeteki Datsui Shougi Mini Acrylic Block Keychain Tsuki",
+        "ヌキコレvol.98 ブルゲ的脱衣将棋 standard edition",
         "ヌキコレvol.98 ブルゲ的脱衣将棋 ミニアクリルブロックキーホルダー付",
         "ブルゲ的脱衣将棋",
         "ブルゲ的脱衣将棋 ダウンロード版",
@@ -113798,7 +113940,9 @@
       "vndb": "v10053",
       "names": [
         "Hurtbreak Wonderland",
-        "Hurtbreak Wonderland - Download Edition"
+        "Hurtbreak Wonderland - Download Edition",
+        "Hurtbreak Wonderland - Package Edition",
+        "Hurtbreak Wonderland - Trial Edition"
       ]
     },
     {
@@ -113806,7 +113950,9 @@
       "bangumi": "259913",
       "vndb": "v10054",
       "names": [
-        "Hurtbreak Wonderland +"
+        "Hurtbreak Wonderland +",
+        "Hurtbreak Wonderland + - Download Edition",
+        "Hurtbreak Wonderland + - Package Edition"
       ]
     },
     {
@@ -115267,10 +115413,10 @@
       "bangumi": "227022",
       "vndb": "v10210",
       "names": [
-        "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no...",
-        "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no... - Download Edition",
-        "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no... - Package Edition",
-        "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no... - Trial Edition",
+        "Ai Suru Tsuma ga Me no Mae de Taninbou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no...",
+        "Ai Suru Tsuma ga Me no Mae de Taninbou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no... - Download Edition",
+        "Ai Suru Tsuma ga Me no Mae de Taninbou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no... - Package Edition",
+        "Ai Suru Tsuma ga Me no Mae de Taninbou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no... - Trial Edition",
         "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……",
         "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの…… ダウンロード版",
         "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの…… パッケージ版",
@@ -119902,7 +120048,8 @@
         "亲吻那片花瓣 米迦勒的少女们",
         "亲吻那片花瓣 ～米卡艾尔的少女们～",
         "亲吻那片花瓣：米迦勒的少女们",
-        "花吻在上——米卡艾鲁的少女们"
+        "花吻在上——米卡艾鲁的少女们",
+        "親吻那片花瓣 米卡艾爾的少女們"
       ]
     },
     {
@@ -119931,7 +120078,8 @@
         "亲吻那片花瓣 米迦勒的少女们",
         "亲吻那片花瓣 ～米卡艾尔的少女们～",
         "亲吻那片花瓣：米迦勒的少女们",
-        "花吻在上——米卡艾鲁的少女们"
+        "花吻在上——米卡艾鲁的少女们",
+        "親吻那片花瓣 米卡艾爾的少女們"
       ]
     },
     {
@@ -122728,6 +122876,7 @@
       "vndb": "v10992",
       "names": [
         "Biniku no Kaori - Bangai Hen",
+        "Biniku no Kaori - Side Story",
         "Meirou zhi Xiang Fanwai Pian",
         "Meirou zhi Xiang: Fanwai Pian",
         "媚肉の香り 番外編",
@@ -123300,11 +123449,10 @@
       "bangumi": "285638",
       "vndb": "v11060",
       "names": [
-        "C' ~Can't Live Without You~",
         "C' ~Can't Live Without You~ Download Edition",
         "C'～can't live without you～ ダウンロード版",
         "C’ - can’t live without you",
-        "C’～can’t live without you～"
+        "C’ ~can’t live without you~"
       ]
     },
     {
@@ -125806,9 +125954,9 @@
       "bangumi": "51689",
       "vndb": "v11373",
       "names": [
-        "Osananajimi to Juu Nen, Natsu",
-        "Osananajimi to Juu Nen, Natsu - Download Edition",
-        "Osananajimi to Juu Nen, Natsu - Package Edition",
+        "Osananajimi to Juunen, Natsu",
+        "Osananajimi to Juunen, Natsu - Download Edition",
+        "Osananajimi to Juunen, Natsu - Package Edition",
         "幼馴染と十年、夏",
         "幼馴染と十年、夏 ダウンロード版",
         "幼馴染と十年、夏 パッケージ版",
@@ -136071,6 +136219,7 @@
       "names": [
         "Huawen zai Shang - Baixue Qishi",
         "Huawen zai Shang Baixue Qishi",
+        "Qinwen Napian Huaban Baixue de Qishi",
         "Sono Hanabira 13 - Snow White Knight",
         "Sono Hanabira ni Kuchizuke o - Shirayuki no Kishi",
         "Sono Hanabira ni Kuchizuke o: Shirayuki no Kishi",
@@ -136080,6 +136229,7 @@
         "その花びらにくちづけを 白雪の騎士 ダウンロード版",
         "その花びらにくちづけを　白雪の騎士",
         "その花びらにくちづけを　白雪の騎士 体験版",
+        "亲吻那片花瓣 白雪的骑士",
         "亲吻那片花瓣 ～白雪的骑士～",
         "花吻在上 白雪骑士"
       ]
@@ -146513,7 +146663,11 @@
       "vndb": "v14077",
       "names": [
         "Haitoku Sensation",
-        "背徳せんせーしょん"
+        "Haitoku Sensation - Download Edition",
+        "Haitoku Sensation - Package Edition",
+        "背徳せんせーしょん",
+        "背徳せんせーしょん ダウンロード版",
+        "背徳せんせーしょん パッケージ版"
       ]
     },
     {
@@ -147828,6 +147982,7 @@
         "Love Sweets",
         "Love Sweets - Download Edition",
         "Love Sweets - Trial Edition",
+        "Love Sweets - Uncensored Patch",
         "Love Sweets ダウンロード版",
         "Love Sweets 体験版",
         "Love Sweets!",
@@ -149643,8 +149798,10 @@
       "names": [
         "Itoshi no☆My Master",
         "Itoshi no☆My Master - Download Edition",
+        "Itoshi no☆My Master - Package Edition",
         "愛しの☆マイマスター",
-        "愛しの☆マイマスター ダウンロード版"
+        "愛しの☆マイマスター ダウンロード版",
+        "愛しの☆マイマスター パッケージ版"
       ]
     },
     {
@@ -157305,6 +157462,17 @@
     },
     {
       "steam": "",
+      "bangumi": "664840",
+      "vndb": "v15452",
+      "names": [
+        "Holidays In The Sun",
+        "Holidays in the Sun",
+        "夏休みがまちどおしい",
+        "阳光假日"
+      ]
+    },
+    {
+      "steam": "",
       "bangumi": "531244",
       "vndb": "v15456",
       "names": [
@@ -161325,8 +161493,12 @@
       "names": [
         "Gongzhu Jiari",
         "Princess Holiday",
+        "Princess Holiday - Download Edition",
+        "Princess Holiday - Package Edition",
         "Princess Holiday - Trial Edition",
         "ぷりんせすほりでー",
+        "ぷりんせすほりでー ダウンロード版",
+        "ぷりんせすほりでー パッケージ版",
         "ぷりんせすほりでー 体験版",
         "公主假日"
       ]
@@ -163524,9 +163696,9 @@
       "bangumi": "227028",
       "vndb": "v16205",
       "names": [
-        "Netorare Osananajimi - Tanin Bou ga Sounyuuzumi Datta Saiai Kanojo",
-        "Netorare Osananajimi - Tanin Bou ga Sounyuuzumi Datta Saiai Kanojo - Download Edition",
-        "Netorare Osananajimi - Tanin Bou ga Sounyuuzumi Datta Saiai Kanojo - Package Edition",
+        "Netorare Osananajimi - Taninbou ga Sounyuuzumi Datta Saiai Kanojo",
+        "Netorare Osananajimi - Taninbou ga Sounyuuzumi Datta Saiai Kanojo - Download Edition",
+        "Netorare Osananajimi - Taninbou ga Sounyuuzumi Datta Saiai Kanojo - Package Edition",
         "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女",
         "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女 ダウンロード版",
         "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女 パッケージ版"
@@ -163842,13 +164014,13 @@
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+",
         "Phantom Thief Angels: Twin Angel - Labyrinth of Time and World - Re:light+ DLC",
         "快盗天使ツインエンジェル 〜時とセカイの迷宮〜",
-        "快盗天使ツインエンジェル 〜時とセカイの迷宮〜 Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:birth/Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light - Demo",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light+",
         "快盗天使ツインエンジェル ～時とセカイの迷宮～ Re:light+ DLC",
         "快盗天使双胞胎 〜时间与世界的迷宫〜",
+        "快盗天使双胞胎 〜时间与世界的迷宫〜 Re:birth/Re:light",
         "快盗天使双胞胎 〜时间与世界的迷宫〜 Re:light",
         "快盗天使双胞胎 〜时间与世界的迷宫〜 Re:light - Demo",
         "快盗天使双胞胎 〜时间与世界的迷宫〜 Re:light+",
@@ -164610,6 +164782,7 @@
         "Sorcery Jokers - All-Ages Edition",
         "Sorcery Jokers - Download Edition",
         "Sorcery Jokers - Trial Edition",
+        "Sorcery Jokers - Uncensored Patch",
         "ソーサリージョーカーズ",
         "ソーサリージョーカーズ ダウンロード版",
         "ソーサリージョーカーズ 体験版",
@@ -166533,8 +166706,10 @@
       "vndb": "v16580",
       "names": [
         "Akogare no Ano Ko no Musume wa Boku no Yome",
+        "Akogare no Ano Ko no Musume wa Boku no Yome - Package Edition",
         "My Little Wife",
-        "憧れのあの子の娘は僕の嫁"
+        "憧れのあの子の娘は僕の嫁",
+        "憧れのあの子の娘は僕の嫁 パッケージ版"
       ]
     },
     {
@@ -175206,6 +175381,7 @@
         "Kyuuketsuki no Libra - Download Edition",
         "Kyuuketsuki no Libra - Package Edition",
         "Kyuuketsuki no Libra - Trial Edition",
+        "Kyuuketsuki no Libra - Uncensored Patch",
         "Kyuuketsuki no Libra Shokai Gentei Hadaka Patch",
         "Libra of the Vampire Princess",
         "Libra of the Vampire Princess - 18+ Physical Patch",
@@ -175261,12 +175437,12 @@
         "Under One Wing - Censored Edition",
         "Under One Wing - Mosaic Restoration Patch",
         "Under one wing",
+        "Zai Tongyi Wuyan de Yuyi zhi Xia",
         "Zai tongyi wuyan de yuyi zhi xia",
         "ひとつ屋根の、ツバサの下で",
         "ひとつ屋根の、ツバサの下で ダウンロード版",
         "ひとつ屋根の、ツバサの下で パッケージ版",
         "ひとつ屋根の、ツバサの下で 体験版",
-        "同一屋檐下，羽翼下的故事",
         "同一屋簷下，羽翼下的故事",
         "在同一屋檐的羽翼之下"
       ]
@@ -194004,6 +194180,7 @@
         "Tsukikage no Simulacre -Kaihou no Hane- First Press Limited Edition",
         "Tsukikage no Simulacre -Kaihou no Hane- Regular Edition",
         "Tsukikage no Simulacre ~ The Moonlight Copycat",
+        "Tsukikage no Simulacre ~ Wings of Liberation",
         "Tsukikage no Simulacre: Kaihou no Hane",
         "Yueying Meixiang -Jiefang zhi Yu-",
         "Yueying Meixiang -Jiefang zhi Yu- R18 Patch",
@@ -194033,6 +194210,7 @@
         "Tsukikage no Simulacre -Kaihou no Hane- First Press Limited Edition",
         "Tsukikage no Simulacre -Kaihou no Hane- Regular Edition",
         "Tsukikage no Simulacre ~ The Moonlight Copycat",
+        "Tsukikage no Simulacre ~ Wings of Liberation",
         "Tsukikage no Simulacre: Kaihou no Hane",
         "Yueying Meixiang -Jiefang zhi Yu-",
         "Yueying Meixiang -Jiefang zhi Yu- R18 Patch",
@@ -194787,7 +194965,7 @@
       "vndb": "v20053",
       "names": [
         "Pact with a Witch",
-        "Pact with a Witch Extended v0.22.04",
+        "Pact with a Witch Extended v00.23.00",
         "Pact with a Witch v00.22.06"
       ]
     },
@@ -198787,6 +198965,7 @@
         "Imouto ga Ji ni Natta no de Zayaku o Irete Yatta Ken",
         "Imouto ga Ji ni Natta no de Zayaku o Irete Yatta Ken - Download Edition",
         "Imouto ga Ji ni Natta no de Zayaku o Irete Yatta Ken - Package Edition",
+        "Imouto ga Ji ni Natta no de Zayaku o Irete Yatta Ken - Uncensored Patch",
         "My Little Sister Can't Possibly Have A Hemorrhoid?!",
         "妹が痔になったので座薬を入れてやった件",
         "妹が痔になったので座薬を入れてやった件 ダウンロード版",
@@ -199902,7 +200081,11 @@
       "vndb": "v20637",
       "names": [
         "Yurinate!",
+        "Yurinate! - Download Edition",
+        "Yurinate! - Package Edition",
         "百合ねいと!",
+        "百合ねいと! ダウンロード版",
+        "百合ねいと! パッケージ版",
         "百合ねいと！"
       ]
     },
@@ -203742,6 +203925,7 @@
         "Kenzen! Hentai Seikatsu no Susume - Download Edition",
         "Kenzen! Hentai Seikatsu no Susume - Package Edition",
         "Kenzen! Hentai Seikatsu no Susume - Trial Edition",
+        "Kenzen! Hentai Seikatsu no Susume - Uncensored Patch",
         "健全！变态生活的劝诱",
         "健全！変態生活のススメ",
         "健全！変態生活のススメ ダウンロード版",
@@ -206507,9 +206691,11 @@
         "Bitch na Gyaru ga Shojo de Nani ga Warui?",
         "Bitch na Gyaru ga Shojo de Nani ga Warui? - Download Edition",
         "Bitch na Gyaru ga Shojo de Nani ga Warui? - Package Edition",
+        "Bitch na Gyaru ga Shojo de Nani ga Warui? ~Shojo Bitch Quiz~",
         "Innocent Stuck-Up Girls",
         "Nikushoku Gal wa Seijun Ha!? ~Innocent Stuck-up Girls!~",
         "Roushi Lamei Jing Shi Qingchun Pai!? ~Innocent Stuck-up Girls!~",
+        "ビッチなギャルが処女で何が悪い?  ～処女ビッチクイズ～",
         "ビッチなギャルが処女で何が悪い？",
         "ビッチなギャルが処女で何が悪い？ ダウンロード版",
         "ビッチなギャルが処女で何が悪い？ パッケージ版",
@@ -215595,10 +215781,11 @@
       ]
     },
     {
-      "steam": "",
+      "steam": "4803060",
       "bangumi": "241401",
       "vndb": "v22657",
       "names": [
+        "Leave It to the Ladies! ~ Sandwiched Between My Dorm Manager and My Boss~",
         "Onee-san ni Makasenasai! ~Ryoubo to Joushi no Yawaraka Oppai ni Hasamarete~",
         "Onee-san ni Makasenasai! ~Ryoubo to Joushi no Yawaraka Oppai ni Hasamarete~ - Download Edition",
         "おねえさんに任せなさいっ！ ～寮母と上司の柔らかおっぱいに挟まれて～",
@@ -215615,13 +215802,15 @@
         "Uchi no Kanojo - Download Edition",
         "Uchi no Kanojo - Package Edition",
         "Uchi no Kanojo - Trial Edition",
+        "Uchi no Kanojo - Uncensor Patch",
         "Uchikano: Living With My Girlfriend",
         "Uchikano: Living With My Girlfriend - Mosaic Restoration Patch",
         "同居女友",
         "家の彼女",
         "家の彼女 ダウンロード版",
         "家の彼女 パッケージ版",
-        "家の彼女 体験版"
+        "家の彼女 体験版",
+        "家の彼女 無修正パッチ"
       ]
     },
     {
@@ -216739,8 +216928,12 @@
       "vndb": "v22794",
       "names": [
         "Akane to Nazuna no, Love Love☆Yuri Seikatsu",
+        "Akane to Nazuna no, Love Love☆Yuri Seikatsu - Download Edition",
+        "Akane to Nazuna no, Love Love☆Yuri Seikatsu - Package Edition",
         "Akane to Nazuna no, Love Love☆Yuri Seikatsu - Trial Version",
         "あかねとなずなの、らぶらぶ☆百合性活",
+        "あかねとなずなの、らぶらぶ☆百合性活 ダウンロード版",
+        "あかねとなずなの、らぶらぶ☆百合性活 パッケージ版",
         "あかねとなずなの、らぶらぶ☆百合性活 体験版"
       ]
     },
@@ -218069,11 +218262,13 @@
       "vndb": "v22940",
       "names": [
         "Ore no Musume",
-        "Ore no Musume CD-ROM Edition",
-        "Ore no Musume Download Edition",
+        "Ore no Musume - CD-ROM Edition",
+        "Ore no Musume - Download Edition",
+        "Ore no Musume - Trial Edition",
         "俺の娘",
         "俺の娘 CD-ROM版",
         "俺の娘 ダウンロード版",
+        "俺の娘 体験版",
         "我的女儿"
       ]
     },
@@ -220344,6 +220539,7 @@
         "Koboreochiru Shoujo-tachi ~Papakatsu JC Kairaku Ochi no Kiroku~ Package Edition",
         "Koboreochiru Shoujo-tachi ~Papakatsu JC Kairaku Ochi no Kiroku~ Trial Edition",
         "凋落的少女们～爸爸活 JC生活的快乐堕落记录",
+        "凋落的少女们～爸爸活 JC生活的快乐堕落记录～",
         "零れ落ちる少女たち ～パパ活ＪＣ快楽堕ちの記録～",
         "零れ落ちる少女たち ～パパ活ＪＣ快楽堕ちの記録～ ダウンロード版",
         "零れ落ちる少女たち ～パパ活ＪＣ快楽堕ちの記録～ パッケージ版",
@@ -226168,6 +226364,7 @@
         "Ero Voice! H na Voice de Icha Love Success ♪ - Download Edition",
         "Ero Voice! H na Voice de Icha Love Success ♪ - Package Edition",
         "Ero Voice! H na Voice de Icha Love Success ♪ - Trial Edition",
+        "Ero Voice! H na Voice de Icha Love Success ♪ - Uncensored Patch",
         "Erovoice! Sexy Voices Lead to a Successful Love Life♪",
         "えろぼいす！ Hなボイスでいちゃラブサクセス♪",
         "えろぼいす！ Hなボイスでいちゃラブサクセス♪ ダウンロード版",
@@ -230836,6 +231033,15 @@
       ]
     },
     {
+      "steam": "",
+      "bangumi": "735623",
+      "vndb": "v24895",
+      "names": [
+        "Telescope Kaleidoscope",
+        "テレスコープ・カレイドスコープ"
+      ]
+    },
+    {
       "steam": "949670",
       "bangumi": "",
       "vndb": "v24896",
@@ -233698,7 +233904,6 @@
       "bangumi": "275265",
       "vndb": "v25366",
       "names": [
-        "Koikari - Love For Hire",
         "Lian'ai, Wo Jiu Jiezou Le - Demosiac Patch",
         "Lian'ai, Wo Jiu Jiezou lo",
         "Ren'ai, Karichaimashita",
@@ -233731,7 +233936,6 @@
       "bangumi": "275265",
       "vndb": "v25366",
       "names": [
-        "Koikari - Love For Hire",
         "Lian'ai, Wo Jiu Jiezou Le - Demosiac Patch",
         "Lian'ai, Wo Jiu Jiezou lo",
         "Ren'ai, Karichaimashita",
@@ -235289,15 +235493,6 @@
       "vndb": "v25609",
       "names": [
         "A Game For You, Josh"
-      ]
-    },
-    {
-      "steam": "1137550",
-      "bangumi": "",
-      "vndb": "v25611",
-      "names": [
-        "My Only Sunshine",
-        "My Only Sunshine Demo"
       ]
     },
     {
@@ -242482,6 +242677,7 @@
         "Sakura no Kumo * Scarlet no Koi - Trial Edition Full Version",
         "Sakura no Kumo * Scarlet no Koi - Trial Edition Vol.1",
         "Sakura no Kumo * Scarlet no Koi ~Complete Edition~",
+        "Ying Yun ~Zhuiyi Linghe Qihuan Wuyu~",
         "Ying-se zhi Yun * Feise zhi Lian",
         "Yinghua Yun＊Feihong Lian",
         "さくらの雲＊スカアレットの恋",
@@ -242493,6 +242689,7 @@
         "さくれっと",
         "さくレット",
         "樱云",
+        "樱云～追忆 令和奇幻物语～",
         "樱色之云绯色之恋",
         "樱色之云＊绯色之恋",
         "樱花之云与绯红之恋",
@@ -242512,6 +242709,7 @@
         "Sakura no Kumo * Scarlet no Koi - Trial Edition Full Version",
         "Sakura no Kumo * Scarlet no Koi - Trial Edition Vol.1",
         "Sakura no Kumo * Scarlet no Koi ~Complete Edition~",
+        "Ying Yun ~Zhuiyi Linghe Qihuan Wuyu~",
         "Ying-se zhi Yun * Feise zhi Lian",
         "Yinghua Yun＊Feihong Lian",
         "さくらの雲＊スカアレットの恋",
@@ -242520,6 +242718,7 @@
         "さくらの雲＊スカアレットの恋 体験版第一弾",
         "さくらの雲＊スカアレットの恋 抱き枕カバー付限定版",
         "さくらの雲＊スカアレットの恋 ～完全版～",
+        "樱云～追忆 令和奇幻物语～",
         "樱色之云绯色之恋",
         "樱色之云＊绯色之恋",
         "樱花云＊绯红恋",
@@ -242538,6 +242737,7 @@
         "Sakura no Kumo * Scarlet no Koi - Trial Edition Full Version",
         "Sakura no Kumo * Scarlet no Koi - Trial Edition Vol.1",
         "Sakura no Kumo * Scarlet no Koi ~Complete Edition~",
+        "Ying Yun ~Zhuiyi Linghe Qihuan Wuyu~",
         "Ying-se zhi Yun * Feise zhi Lian",
         "Yinghua Yun＊Feihong Lian",
         "さくらの雲＊スカアレットの恋",
@@ -242546,6 +242746,7 @@
         "さくらの雲＊スカアレットの恋 体験版第一弾",
         "さくらの雲＊スカアレットの恋 抱き枕カバー付限定版",
         "さくらの雲＊スカアレットの恋 ～完全版～",
+        "樱云～追忆 令和奇幻物语～",
         "樱色之云＊绯色之恋",
         "樱花云＊绯红恋",
         "櫻花雲＊緋紅戀"
@@ -256963,6 +257164,22 @@
       ]
     },
     {
+      "steam": "",
+      "bangumi": "314512",
+      "vndb": "v28806",
+      "names": [
+        "Tsui no Sora Remake",
+        "Tsui no Sora Remake Mosaic Correction Patch",
+        "Tsui no Sora Remake [2025 ver]",
+        "Zhong Zhi Kong Remake",
+        "Zhong zhi Kong Remake",
+        "終ノ空 remake",
+        "終ノ空 remake モザイク修正パッチ",
+        "终之空 remake",
+        "终之空Remake"
+      ]
+    },
+    {
       "steam": "1251640",
       "bangumi": "",
       "vndb": "v28809",
@@ -260885,6 +261102,7 @@
         "Suteki na Kanojo no Tsukurikata - Demo",
         "Suteki na Kanojo no Tsukurikata - R18 Patch",
         "Suteki na Kanojo no Tsukurikata - Steam Edition",
+        "Suteki na Kanojo no Tsukurikata - Steam Edition Uncensored Patch",
         "Wanmei Nüyou de Zhizuo Fangfa - 18+ Edition",
         "可愛女友的獲取方法",
         "可愛女友的獲取方法 - Demo",
@@ -260898,7 +261116,8 @@
         "素敵な彼女の作り方",
         "素敵な彼女の作り方 Demo",
         "素敵な彼女の作り方 R18パッチ",
-        "素敵な彼女の作り方 steam版"
+        "素敵な彼女の作り方 steam版",
+        "素敵な彼女の作り方 steam版无码补丁"
       ]
     },
     {
@@ -260918,6 +261137,7 @@
         "Suteki na Kanojo no Tsukurikata - Demo",
         "Suteki na Kanojo no Tsukurikata - R18 Patch",
         "Suteki na Kanojo no Tsukurikata - Steam Edition",
+        "Suteki na Kanojo no Tsukurikata - Steam Edition Uncensored Patch",
         "Wanmei Nüyou de Zhizuo Fangfa - 18+ Edition",
         "可愛女友的獲取方法",
         "可愛女友的獲取方法 - Demo",
@@ -260931,7 +261151,8 @@
         "素敵な彼女の作り方",
         "素敵な彼女の作り方 Demo",
         "素敵な彼女の作り方 R18パッチ",
-        "素敵な彼女の作り方 steam版"
+        "素敵な彼女の作り方 steam版",
+        "素敵な彼女の作り方 steam版无码补丁"
       ]
     },
     {
@@ -263232,6 +263453,16 @@
         "神聖昂燐ダクリュオン ～正しい天使の育てかた～ DLC同梱版",
         "神聖昂燐ダクリュオン ～正しい天使の育てかた～ ダウンロード版",
         "神聖昂燐ダクリュオン ～正しい天使の育てかた～ 通常版"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735059",
+      "vndb": "v29782",
+      "names": [
+        "Igyou Byoutou SILENCE OF THE DAMNED",
+        "SILENCE OF THE DAMNED (English ver.)",
+        "異形病棟 SILENCE OF THE DAMNED"
       ]
     },
     {
@@ -269199,6 +269430,14 @@
       ]
     },
     {
+      "steam": "4676440",
+      "bangumi": "730972",
+      "vndb": "v30551",
+      "names": [
+        "Naked Ambition"
+      ]
+    },
+    {
       "steam": "1555110",
       "bangumi": "332964",
       "vndb": "v30553",
@@ -271945,6 +272184,7 @@
       "vndb": "v31066",
       "names": [
         "College Craze",
+        "College Craze - Demo",
         "College Craze v0.7"
       ]
     },
@@ -282402,6 +282642,18 @@
       ]
     },
     {
+      "steam": "",
+      "bangumi": "735195",
+      "vndb": "v32793",
+      "names": [
+        "Muv-Luv Alternative Chronicles: Last Divers",
+        "Muv-luv Alternative 编年史：最后的空降兵",
+        "Muv-luv Alternative 编年史：最后的轨道兵团",
+        "マブラヴ オルタネイティヴ クロニクルズ ～ラスト・ダイバーズ",
+        "マブラヴ オルタネイティヴ クロニクルズ ～ラスト・ダイバーズ～"
+      ]
+    },
+    {
       "steam": "889700",
       "bangumi": "",
       "vndb": "v32795",
@@ -287183,6 +287435,7 @@
         "DeadΩAegis - Another Record",
         "Mahou Shoujo Shoumou Sensen another record -Chiisaki Mono-tachi no Yume-",
         "Mahou Shoujo Shoumou Sensen another record -Chiisaki Mono-tachi no Yume- Download Edition",
+        "Mahou Shoujo Shoumou Sensen another record -Chiisaki Mono-tachi no Yume- English Patch",
         "Mahou Shoujo Shoumou Sensen another record -Chiisaki Mono-tachi no Yume- Package Edition",
         "魔法少女消耗戦線 another record -ちいさきものたちのゆめ-",
         "魔法少女消耗戦線 another record -ちいさきものたちのゆめ- ダウンロード版",
@@ -289056,6 +289309,7 @@
         "Kosodate o Oeta Tsuma ga Daigaku ni Kayoi Hajimete kara...... ~Musuko no Yuujin to no Saikai~ Download Edition",
         "Kosodate o Oeta Tsuma ga Daigaku ni Kayoi Hajimete kara...... ~Musuko no Yuujin to no Saikai~ Package Edition",
         "Kosodate o Oeta Tsuma ga Daigaku ni Kayoi Hajimete kara...... ~Musuko no Yuujin to no Saikai~ Trial Edition",
+        "Since My Wife, Having Finished Raising Our Child, Started Attending College ~Reunion With My Son’s Friend~",
         "子育てを終えた妻が大学に通い始めてから……～息子の友人との再会",
         "子育てを終えた妻が大学に通い始めてから……～息子の友人との再会～",
         "子育てを終えた妻が大学に通い始めてから……～息子の友人との再会～ ダウンロード版",
@@ -295565,6 +295819,19 @@
       ]
     },
     {
+      "steam": "4933330",
+      "bangumi": "",
+      "vndb": "v35900",
+      "names": [
+        "KILLUMINATE",
+        "Liuguang Zuiying: KILLUMINATE",
+        "Project Code \"M\" - C101 Demo",
+        "キルミネイト",
+        "プロジェクトコード“M”C101デモ",
+        "流光罪影：KILLUMINATE"
+      ]
+    },
+    {
       "steam": "",
       "bangumi": "417822",
       "vndb": "v35912",
@@ -295645,7 +295912,8 @@
       "vndb": "v35945",
       "names": [
         "Our Home, My Keeper",
-        "Our Home, My Keeper - Demo"
+        "Our Home, My Keeper - Demo",
+        "Our Home, My Keeper - Physical Edition"
       ]
     },
     {
@@ -295654,7 +295922,8 @@
       "vndb": "v35945",
       "names": [
         "Our Home, My Keeper",
-        "Our Home, My Keeper - Demo"
+        "Our Home, My Keeper - Demo",
+        "Our Home, My Keeper - Physical Edition"
       ]
     },
     {
@@ -304111,7 +304380,17 @@
       "bangumi": "654074",
       "vndb": "v38091",
       "names": [
-        "Ukraine War Stories"
+        "Ukraine War Stories",
+        "Ukraine War Stories Demo"
+      ]
+    },
+    {
+      "steam": "2064740",
+      "bangumi": "654074",
+      "vndb": "v38091",
+      "names": [
+        "Ukraine War Stories",
+        "Ukraine War Stories Demo"
       ]
     },
     {
@@ -309385,6 +309664,15 @@
         "Zero End v0.3.7c",
         "Zero End: Chapter One",
         "Zero End: Chapter Two"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735060",
+      "vndb": "v39854",
+      "names": [
+        "Kusugurishi Retsuden",
+        "くすぐり師列伝"
       ]
     },
     {
@@ -315911,6 +316199,7 @@
       "vndb": "v42019",
       "names": [
         "Endless Monday: Dreams and Deadlines",
+        "Endless Monday: Dreams and Deadlines - Physical Edition",
         "Yongbujieshu De Xingqiyi: Mengxiang Yu Sixian",
         "永不结束的星期一：梦想与死线"
       ]
@@ -319380,6 +319669,26 @@
       "names": [
         "Love Lock",
         "Love Lock - Demo"
+      ]
+    },
+    {
+      "steam": "5333050",
+      "bangumi": "",
+      "vndb": "v43272",
+      "names": [
+        "Once Upon A Time",
+        "Once Upon A Time - 2nd Demo",
+        "Once Upon A Time - Demo"
+      ]
+    },
+    {
+      "steam": "5333070",
+      "bangumi": "",
+      "vndb": "v43272",
+      "names": [
+        "Once Upon A Time",
+        "Once Upon A Time - 2nd Demo",
+        "Once Upon A Time - Demo"
       ]
     },
     {
@@ -323154,6 +323463,15 @@
         "youth Kurage to Kimi to Denshi Bochi",
         "youth 海月と君と電子墓地",
         "youth 海月与你与电子墓地"
+      ]
+    },
+    {
+      "steam": "3116300",
+      "bangumi": "",
+      "vndb": "v44502",
+      "names": [
+        "Big City Dreaming",
+        "Big City Dreaming - Demo"
       ]
     },
     {
@@ -328710,17 +329028,6 @@
         "オレのしつけ方",
         "オレのしつけ方 ダウンロード版",
         "オレのしつけ方 パッケージ版"
-      ]
-    },
-    {
-      "steam": "",
-      "bangumi": "447351",
-      "vndb": "v46323",
-      "names": [
-        "Tokyo Gentou",
-        "东京幻灯",
-        "東京幻燈",
-        "東京幻燈 -Tokyo Phantasmagoria-"
       ]
     },
     {
@@ -334612,12 +334919,14 @@
       "vndb": "v47645",
       "names": [
         "Kyonyuu Onaho Youkai to Inaka Life mo H mo Mankitsu Seikatsu",
+        "Kyonyuu Onaho Youkai to Inaka Life mo H mo Mankitsu Seikatsu - Download Deluxe Edition",
         "Kyonyuu Onaho Youkai to Inaka Life mo H mo Mankitsu Seikatsu - Download Edition",
         "Kyonyuu Onaho Youkai to Inaka Life mo H mo Mankitsu Seikatsu - Momo Dakimakura Cover Included",
         "Kyonyuu Onaho Youkai to Inaka Life mo H mo Mankitsu Seikatsu - Package Edition",
         "Kyonyuu Onaho Youkai to Inaka Life mo H mo Mankitsu Seikatsu - Trial Edition",
         "巨乳オナホ妖怪と田舎ライフもHも満喫生活",
         "巨乳オナホ妖怪と田舎ライフもHも満喫生活 ダウンロード版",
+        "巨乳オナホ妖怪と田舎ライフもHも満喫生活 ダウンロード豪華版",
         "巨乳オナホ妖怪と田舎ライフもHも満喫生活 パッケージ版",
         "巨乳オナホ妖怪と田舎ライフもHも満喫生活 モモ抱き枕カバー付き",
         "巨乳オナホ妖怪と田舎ライフもHも満喫生活 体験版"
@@ -337374,6 +337683,15 @@
         "Yume de Yaretara",
         "夢で犯れたら",
         "梦中侵犯"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735669",
+      "vndb": "v48385",
+      "names": [
+        "The Ooya-san 2 ~Gedou no Licence~",
+        "ザ・大家さん2 ～外道のライセンス～"
       ]
     },
     {
@@ -341253,7 +341571,7 @@
       "vndb": "v49183",
       "names": [
         "Guncade",
-        "Guncade (Demo)"
+        "Guncade Demo"
       ]
     },
     {
@@ -342437,8 +342755,7 @@
       "bangumi": "479549",
       "vndb": "v49427",
       "names": [
-        "Ayano, Ravished By Bullies (Standard Version)",
-        "Ayano, Ravished By Bullies (Uncensored Version)",
+        "Ayano, Ravished By Bullies",
         "Ijimekko ni Okasareru Boku no Ane",
         "Ijimekko ni Okasareru Boku no Ane - Download Edition",
         "Ijimekko ni Okasareru Boku no Ane - Getchu Set",
@@ -345711,6 +346028,7 @@
         "Secret Love (Kari) - Download Edition",
         "Secret Love (Kari) - First Press Edition",
         "Secret Love (Kari) - Trial Edition",
+        "Secret Love (Kari?)",
         "Secret Love (Or Not?)",
         "シークレットラブ（仮）",
         "シークレットラブ（仮）ダウンロード版",
@@ -352209,6 +352527,17 @@
       "bangumi": "",
       "vndb": "v51466",
       "names": [
+        "OKeverything:Kitchen pregnancy with a sexy housewife",
+        "Wo Shuo Shenme Tamen Dou Daying (OKeverything)",
+        "我说什么她们都答应（OKeverything）"
+      ]
+    },
+    {
+      "steam": "3177040",
+      "bangumi": "",
+      "vndb": "v51466",
+      "names": [
+        "OKeverything:Kitchen pregnancy with a sexy housewife",
         "Wo Shuo Shenme Tamen Dou Daying (OKeverything)",
         "我说什么她们都答应（OKeverything）"
       ]
@@ -352795,6 +353124,20 @@
     },
     {
       "steam": "2492120",
+      "bangumi": "443569",
+      "vndb": "v51653",
+      "names": [
+        "SAEKO: Giantess Dating Sim",
+        "SAEKO: Giantess Dating Sim - Demo",
+        "SAEKO: Nü Juren Lian'ai Moni",
+        "SAEKO: Nü Juren Lianai Moni",
+        "SAEKO：女巨人恋爱模拟",
+        "SAEKO：女巨人戀愛模擬",
+        "冴子：女巨人恋爱模拟"
+      ]
+    },
+    {
+      "steam": "3009990",
       "bangumi": "443569",
       "vndb": "v51653",
       "names": [
@@ -353963,7 +354306,6 @@
       "names": [
         "Wenzi Youxi",
         "Word Game",
-        "wen zi you xi",
         "モジユウギ",
         "文字游戏",
         "文字遊戲"
@@ -354379,10 +354721,12 @@
       "vndb": "v51928",
       "names": [
         "Ren'ai Jakusha na Osananajimi Shoujo to Ren'ai Kyousha na Kanojo",
+        "Ren'ai Jakusha na Osananajimi Shoujo to Ren'ai Kyousha na Kanojo - Download Edition",
         "Ren'ai Jakusha na Osananajimi Shoujo to Ren'ai Kyousha na Kanojo - Package Edition",
         "Ren'ai Jakusha na Osananajimi Shoujo to Ren'ai Kyousha na Kanojo - Trial Edition",
         "Ren'ai Jakusha na Osananajimi Shoujo to Ren'ai Kyousha na Kanojo Yume Dakara - Download Card Edition",
         "恋愛弱者な幼馴染少女と恋愛強者な彼女",
+        "恋愛弱者な幼馴染少女と恋愛強者な彼女 ダウンロード版",
         "恋愛弱者な幼馴染少女と恋愛強者な彼女 パッケージ版",
         "恋愛弱者な幼馴染少女と恋愛強者な彼女 体験版",
         "恋愛弱者な幼馴染少女と恋愛強者な彼女 夢だから ダウンロードカード版"
@@ -354926,7 +355270,7 @@
       "bangumi": "526564",
       "vndb": "v52031",
       "names": [
-        "Bakappuru Supplement",
+        "Bakaple Supplement",
         "Bakappuru Supplement - Deluxe Edition with Dakimakura Cover",
         "Bakappuru Supplement - Download Edition",
         "Bakappuru Supplement - Regular Edition",
@@ -355985,7 +356329,8 @@
       "vndb": "v52313",
       "names": [
         "Lost in Limbo",
-        "Lost in Limbo - Demo"
+        "Lost in Limbo - Demo",
+        "Lost in Limbo - Early Access"
       ]
     },
     {
@@ -355994,7 +356339,8 @@
       "vndb": "v52313",
       "names": [
         "Lost in Limbo",
-        "Lost in Limbo - Demo"
+        "Lost in Limbo - Demo",
+        "Lost in Limbo - Early Access"
       ]
     },
     {
@@ -356145,6 +356491,7 @@
       "vndb": "v52359",
       "names": [
         "Chotto Namaiki na Toilet no Hanako-san ~Ecchi Gakuen no Obake to Ero Ero Sakusei Seikatsu~",
+        "Chotto Namaiki na Toilet no Hanako-san ~Ecchi Gakuen no Obake to Ero Ero Sakusei Seikatsu~ Download Deluxe Edition",
         "Chotto Namaiki na Toilet no Hanako-san ~Ecchi Gakuen no Obake to Ero Ero Sakusei Seikatsu~ Download Edition",
         "Chotto Namaiki na Toilet no Hanako-san ~Ecchi Gakuen no Obake to Ero Ero Sakusei Seikatsu~ Hanako-san Dakimakura Cover Included",
         "Chotto Namaiki na Toilet no Hanako-san ~Ecchi Gakuen no Obake to Ero Ero Sakusei Seikatsu~ New System Trial Version",
@@ -356152,6 +356499,7 @@
         "Chotto Namaiki na Toilet no Hanako-san ~Ecchi Gakuen no Obake to Ero Ero Sakusei Seikatsu~ Trial Edition",
         "ちょっとナマイキなトイレの花子さん ～えっちぃ学園のおばけとエロエロ搾精性活～",
         "ちょっとナマイキなトイレの花子さん ～えっちぃ学園のおばけとエロエロ搾精性活～ ダウンロード版",
+        "ちょっとナマイキなトイレの花子さん ～えっちぃ学園のおばけとエロエロ搾精性活～ ダウンロード豪華版",
         "ちょっとナマイキなトイレの花子さん ～えっちぃ学園のおばけとエロエロ搾精性活～ パッケージ版",
         "ちょっとナマイキなトイレの花子さん ～えっちぃ学園のおばけとエロエロ搾精性活～ 体験版",
         "ちょっとナマイキなトイレの花子さん ～えっちぃ学園のおばけとエロエロ搾精性活～ 新システム体験版",
@@ -356888,6 +357236,16 @@
         "佐和 -SAWA-",
         "佐和 -SAWA- ダウンロード版",
         "佐和 -SAWA- パッケージ版"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "734744",
+      "vndb": "v52502",
+      "names": [
+        "Banshee's Last Spy",
+        "Kamaitachi no Yor",
+        "かまいたちのヨル"
       ]
     },
     {
@@ -358137,10 +358495,10 @@
       "bangumi": "516066",
       "vndb": "v52800",
       "names": [
-        "Hoka no Otoko ni Dakareru Koibito ~Tanin Bou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~",
-        "Hoka no Otoko ni Dakareru Koibito ~Tanin Bou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~ Download Edition",
-        "Hoka no Otoko ni Dakareru Koibito ~Tanin Bou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~ Package Edition",
-        "Hoka no Otoko ni Dakareru Koibito ~Tanin Bou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~ Trial Edition",
+        "Hoka no Otoko ni Dakareru Koibito ~Taninbou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~",
+        "Hoka no Otoko ni Dakareru Koibito ~Taninbou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~ Download Edition",
+        "Hoka no Otoko ni Dakareru Koibito ~Taninbou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~ Package Edition",
+        "Hoka no Otoko ni Dakareru Koibito ~Taninbou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~ Trial Edition",
         "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～",
         "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～ ダウンロード版",
         "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～ パッケージ版",
@@ -358874,15 +359232,6 @@
     },
     {
       "steam": "",
-      "bangumi": "547113",
-      "vndb": "v53029",
-      "names": [
-        "Shojo Kisou Kitan",
-        "少女綺想奇譚"
-      ]
-    },
-    {
-      "steam": "",
       "bangumi": "518270",
       "vndb": "v53035",
       "names": [
@@ -359585,6 +359934,7 @@
         "Aisaika ~Tsuma o Dakaseru Otto no Yugame~",
         "Aisaika ~Tsuma o Dakaseru Otto no Yugame~ PC Download Edition",
         "Aisaika ~Tsuma o Dakaseru Otto no Yugame~ Package Edition",
+        "Devoted Husband – A Husband’s Twisted Love",
         "愛妻家 ～妻を抱かせる夫の歪愛～",
         "愛妻家 ～妻を抱かせる夫の歪愛～ PCダウンロード版",
         "愛妻家 ～妻を抱かせる夫の歪愛～ パッケージ版"
@@ -364665,6 +365015,15 @@
       ]
     },
     {
+      "steam": "",
+      "bangumi": "735443",
+      "vndb": "v54402",
+      "names": [
+        "Kioku Ningyou no Kioku Soushitsu",
+        "記憶人形の記憶喪失"
+      ]
+    },
+    {
       "steam": "3599900",
       "bangumi": "",
       "vndb": "v54407",
@@ -364906,6 +365265,15 @@
       "vndb": "v54459",
       "names": [
         "Truth Universally Acknowledged"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735426",
+      "vndb": "v54461",
+      "names": [
+        "Tomodachi Kankin Gakkou",
+        "友達監禁学校"
       ]
     },
     {
@@ -365554,7 +365922,8 @@
         "キミはやさしく寝取られる -Lustful betrayal- ダウンロード版",
         "キミはやさしく寝取られる -Lustful betrayal- パッケージ版",
         "キミはやさしく寝取られる -Lustful betrayal- 特典付きダウンロード版",
-        "你被温柔地寝取了"
+        "你被温柔地寝取了",
+        "夺人所爱才是爱"
       ]
     },
     {
@@ -369891,8 +370260,27 @@
       ]
     },
     {
+      "steam": "3543570",
+      "bangumi": "588702",
+      "vndb": "v55725",
+      "names": [
+        "Dear Mirror Flower",
+        "Dear Mirror Flower - Demo",
+        "Yagate Chiriyuku Kagami no Hana e",
+        "Yagate Chiriyuku Kagami no Hana e - Demo",
+        "Zhongjiang Diaoling de Jinghua",
+        "Zhongjiang Diaoling de Jinghua - Demo",
+        "やがて散りゆく鏡の花へ",
+        "やがて散りゆく鏡の花へ - Demo",
+        "終將凋零的鏡花",
+        "終將凋零的鏡花 - Demo",
+        "终将凋零的镜花",
+        "终将凋零的镜花 - Demo"
+      ]
+    },
+    {
       "steam": "3638940",
-      "bangumi": "551639",
+      "bangumi": "",
       "vndb": "v55725",
       "names": [
         "Dear Mirror Flower",
@@ -372738,21 +373126,27 @@
         "Bifröst - Prelude to The Storm",
         "Bifröst ~Arashi no Jokyoku~",
         "Bifröst ~Arashi no Jokyoku~ - Demo",
+        "Bifröst ~Arashi no Jokyoku~ - Early Access",
         "Bifröst ~Arashi no Jokyoku~ - Kickstarter Demo",
         "Bifröst: Prelude to the Storm",
         "Bifröst: Prelude to the Storm - Demo",
+        "Bifröst: Prelude to the Storm - Early Access",
         "Bifröst: Prelude to the Storm - Kickstarter Demo",
         "Nixiao Biduan: Fengbao Xuqu",
         "Nixiao Biduan: Fengbao Xuqu - Demo",
+        "Nixiao Biduan: Fengbao Xuqu - Early Access",
         "Nixiao Biduan: Fengbao Xuqu - Kickstarter Demo",
         "ビフレスト〜嵐の序曲〜",
         "ビフレスト〜嵐の序曲〜 - Demo",
+        "ビフレスト〜嵐の序曲〜 - Early Access",
         "ビフレスト〜嵐の序曲〜 - Kickstarter Demo",
         "霓霄彼端：風暴序曲",
         "霓霄彼端：風暴序曲 - Demo",
+        "霓霄彼端：風暴序曲 - Early Access",
         "霓霄彼端：風暴序曲 - Kickstarter Demo",
         "霓霄彼端：风暴序曲",
         "霓霄彼端：风暴序曲 - Demo",
+        "霓霄彼端：风暴序曲 - Early Access",
         "霓霄彼端：风暴序曲 - Kickstarter Demo",
         "霓霄彼端～風暴序曲～",
         "霓霄彼端～风暴序曲～"
@@ -372766,21 +373160,27 @@
         "Bifröst - Prelude to The Storm",
         "Bifröst ~Arashi no Jokyoku~",
         "Bifröst ~Arashi no Jokyoku~ - Demo",
+        "Bifröst ~Arashi no Jokyoku~ - Early Access",
         "Bifröst ~Arashi no Jokyoku~ - Kickstarter Demo",
         "Bifröst: Prelude to the Storm",
         "Bifröst: Prelude to the Storm - Demo",
+        "Bifröst: Prelude to the Storm - Early Access",
         "Bifröst: Prelude to the Storm - Kickstarter Demo",
         "Nixiao Biduan: Fengbao Xuqu",
         "Nixiao Biduan: Fengbao Xuqu - Demo",
+        "Nixiao Biduan: Fengbao Xuqu - Early Access",
         "Nixiao Biduan: Fengbao Xuqu - Kickstarter Demo",
         "ビフレスト〜嵐の序曲〜",
         "ビフレスト〜嵐の序曲〜 - Demo",
+        "ビフレスト〜嵐の序曲〜 - Early Access",
         "ビフレスト〜嵐の序曲〜 - Kickstarter Demo",
         "霓霄彼端：風暴序曲",
         "霓霄彼端：風暴序曲 - Demo",
+        "霓霄彼端：風暴序曲 - Early Access",
         "霓霄彼端：風暴序曲 - Kickstarter Demo",
         "霓霄彼端：风暴序曲",
         "霓霄彼端：风暴序曲 - Demo",
+        "霓霄彼端：风暴序曲 - Early Access",
         "霓霄彼端：风暴序曲 - Kickstarter Demo",
         "霓霄彼端～風暴序曲～",
         "霓霄彼端～风暴序曲～"
@@ -373105,13 +373505,16 @@
       "vndb": "v56597",
       "names": [
         "Nukicolle vol.111 - Ore no Kanojo wa Aku no Onna kanbu",
+        "Ore no Kanojo wa Aku no Onna Kanbu",
         "Ore no Kanojo wa Aku no Onna Kanbu - Download Edition",
+        "Ore no Kanojo wa Aku no Onna Kanbu - Trial Edition",
         "Ore no Kanojo wa Aku no Onna kanbu",
         "Ore no Kanojo wa Aku no Onna kanbu if append scenario",
         "ヌキコレvol.111 俺のカノジョは悪の女幹部",
         "俺のカノジョは悪の女幹部",
         "俺のカノジョは悪の女幹部 if アペンドシナリオ",
-        "俺のカノジョは悪の女幹部 ダウンロード版"
+        "俺のカノジョは悪の女幹部 ダウンロード版",
+        "俺のカノジョは悪の女幹部 体験版"
       ]
     },
     {
@@ -374407,7 +374810,8 @@
         "異病偵探",
         "異病偵探 Demo",
         "病能探偵",
-        "病能探偵 Demo"
+        "病能探偵 Demo",
+        "사이코 슬루스"
       ]
     },
     {
@@ -374426,7 +374830,8 @@
         "異病偵探",
         "異病偵探 Demo",
         "病能探偵",
-        "病能探偵 Demo"
+        "病能探偵 Demo",
+        "사이코 슬루스"
       ]
     },
     {
@@ -374967,9 +375372,11 @@
         "Re:Burn The Bonfire of Taiwan",
         "Re:Burn The Bonfire of Taiwan Demo",
         "Re:Burn ~Taiwan Dead Heat~",
+        "Re:Burn ～Taiwan Dead Heat～",
         "Re:Burn ～台湾デッドヒート～",
         "Taiwan Pilihuo Re:Burn",
         "Taiwan Pilihuo Re:Burn Demo",
+        "台湾霹雳火 Re:Burn",
         "台灣霹靂火 Re:Burn",
         "台灣霹靂火 Re:Burn Demo"
       ]
@@ -374982,9 +375389,11 @@
         "Re:Burn The Bonfire of Taiwan",
         "Re:Burn The Bonfire of Taiwan Demo",
         "Re:Burn ~Taiwan Dead Heat~",
+        "Re:Burn ～Taiwan Dead Heat～",
         "Re:Burn ～台湾デッドヒート～",
         "Taiwan Pilihuo Re:Burn",
         "Taiwan Pilihuo Re:Burn Demo",
+        "台湾霹雳火 Re:Burn",
         "台灣霹靂火 Re:Burn",
         "台灣霹靂火 Re:Burn Demo"
       ]
@@ -376443,6 +376852,7 @@
       "names": [
         "Maoren Zhixin SPIN! 2 - Censored Edition",
         "NEKO-NIN exHeart Spin! 2",
+        "NEKO-NIN exHeart Spin! 2 - 18+ Patch",
         "Neko-Nin exHeart Spin! 2",
         "Neko-Nin exHeart Spin! 2 - Censored Edition",
         "Neko-nin exHeart SPIN! 2",
@@ -377803,6 +378213,16 @@
       "names": [
         "A Tale of Dirty Whiskers",
         "A Tale of Dirty Whiskers - Demo"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735307",
+      "vndb": "v58475",
+      "names": [
+        "Sankyou Blaze",
+        "惨狂Blaze",
+        "惨狂ブレイズ"
       ]
     },
     {
@@ -382880,12 +383300,14 @@
       "bangumi": "593796",
       "vndb": "v59728",
       "names": [
+        "Fal'shyva Alisa — Perekazana istoriya",
         "Itsuwari no Alice -Retold Tale-",
         "Itsuwari no Alice -Retold Tale- - Trial Edition",
         "The False Alice -Retold Tale-",
         "The False Alice -Retold Tale- - Trial Edition",
         "Xuwang Ailisi -Qi Meng Chong Yuan-",
         "Xuwang Ailisi -Qi Meng Chong Yuan- - Trial Edition",
+        "Фальшива Аліса — Переказана історія",
         "イツアリR",
         "偽りのアリス -Retold Tale-",
         "偽りのアリス -Retold Tale- 体験版",
@@ -382899,12 +383321,14 @@
       "bangumi": "593796",
       "vndb": "v59728",
       "names": [
+        "Fal'shyva Alisa — Perekazana istoriya",
         "Itsuwari no Alice -Retold Tale-",
         "Itsuwari no Alice -Retold Tale- - Trial Edition",
         "The False Alice -Retold Tale-",
         "The False Alice -Retold Tale- - Trial Edition",
         "Xuwang Ailisi -Qi Meng Chong Yuan-",
         "Xuwang Ailisi -Qi Meng Chong Yuan- - Trial Edition",
+        "Фальшива Аліса — Переказана історія",
         "イツアリR",
         "偽りのアリス -Retold Tale-",
         "偽りのアリス -Retold Tale- 体験版",
@@ -383098,10 +383522,11 @@
     },
     {
       "steam": "5018720",
-      "bangumi": "",
+      "bangumi": "734537",
       "vndb": "v59772",
       "names": [
         "LaurEli & The Blood Dipped Manor",
+        "LaurEli & the Blood Dipped Manor",
         "Laureli: Blood-Dipped Manor - Demo"
       ]
     },
@@ -383900,6 +384325,14 @@
       "vndb": "v59937",
       "names": [
         "A Court of Chaos"
+      ]
+    },
+    {
+      "steam": "5050460",
+      "bangumi": "729691",
+      "vndb": "v59940",
+      "names": [
+        "Butterfly Æffect: Papillons à Quatre Mains"
       ]
     },
     {
@@ -385446,6 +385879,17 @@
       ]
     },
     {
+      "steam": "",
+      "bangumi": "735075",
+      "vndb": "v60356",
+      "names": [
+        "Mesugaki-chan to Natsuyasumi",
+        "Summer Vacation With a Female Brat",
+        "メ○ガキちゃんと夏休み",
+        "メスガキちゃんと夏休み"
+      ]
+    },
+    {
       "steam": "3533080",
       "bangumi": "",
       "vndb": "v60362",
@@ -386353,6 +386797,15 @@
         "アキハバラOD",
         "アキハバラOD ダウンロード版",
         "アキハバラOD パッケージ版"
+      ]
+    },
+    {
+      "steam": "4195890",
+      "bangumi": "",
+      "vndb": "v60557",
+      "names": [
+        "Heather's Haunted House Party",
+        "Heather's Haunted House Party - Prologue"
       ]
     },
     {
@@ -387726,9 +388179,11 @@
       "names": [
         "Amane — A Promise to the Angel of All",
         "Amaneku Tenshi ni Yakusoku o",
+        "Amaneku Tenshi ni Yakusoku o Oracle, for you",
         "Amaneku Tenshi ni Yakusoku wo",
         "Amaneku Tenshi ni Yakusoku wo - Trial Edition",
         "あまねく天使に約束を",
+        "あまねく天使に約束を Oracle, for you",
         "あまねく天使に約束を 体験版"
       ]
     },
@@ -389782,11 +390237,11 @@
       "bangumi": "618700",
       "vndb": "v61373",
       "names": [
-        "Koi to Mahou no Tea Party",
+        "Koi to Mahou no Tea Party - First Press Edition",
         "Koi to Mahou no Tea Party -mofmof wonderful days-",
         "Lian yu Mofa de Chahui",
-        "恋と魔法のティーパーティー",
         "恋と魔法のティーパーティー -mofmof wonderful days-",
+        "恋と魔法のティーパーティー 初回版",
         "恋与魔法的茶会"
       ]
     },
@@ -390291,7 +390746,7 @@
       "bangumi": "",
       "vndb": "v61492",
       "names": [
-        "Distrail",
+        "DISTRAIL",
         "디스트레일"
       ]
     },
@@ -390512,6 +390967,16 @@
       "names": [
         "Survival Guide",
         "Survival Guide [Day 11 Rework]"
+      ]
+    },
+    {
+      "steam": "5287400",
+      "bangumi": "",
+      "vndb": "v61547",
+      "names": [
+        "Huangyan Qiaoyu",
+        "Lie To Me",
+        "谎言巧语"
       ]
     },
     {
@@ -394090,7 +394555,9 @@
       "names": [
         "Holding Hands v1.0.11",
         "Otetetsunaide",
+        "Otetetsunaide  [ver 1.1.1]",
         "おててつないで",
+        "おててつないで [ver 1.1.1]",
         "保持连接"
       ]
     },
@@ -394425,24 +394892,28 @@
     },
     {
       "steam": "4437770",
-      "bangumi": "",
+      "bangumi": "735261",
       "vndb": "v62600",
       "names": [
+        "Disorientation Syndrome",
         "Mishi Zonghezheng",
         "Mishi Zonghezheng - Demo",
         "迷失综合征",
-        "迷失综合征 - Demo"
+        "迷失综合征 - Demo",
+        "迷失综合征 Disorientation Syndrome"
       ]
     },
     {
       "steam": "4506690",
-      "bangumi": "",
+      "bangumi": "735261",
       "vndb": "v62600",
       "names": [
+        "Disorientation Syndrome",
         "Mishi Zonghezheng",
         "Mishi Zonghezheng - Demo",
         "迷失综合征",
-        "迷失综合征 - Demo"
+        "迷失综合征 - Demo",
+        "迷失综合征 Disorientation Syndrome"
       ]
     },
     {
@@ -395557,6 +396028,17 @@
       ]
     },
     {
+      "steam": "4328540",
+      "bangumi": "",
+      "vndb": "v62863",
+      "names": [
+        "Tang Gong Shi yu Mou",
+        "Tang Gong Shi yu Mou - Demo",
+        "唐宫诗与谋",
+        "唐宫诗与谋 Demo"
+      ]
+    },
+    {
       "steam": "5092650",
       "bangumi": "",
       "vndb": "v62863",
@@ -395882,7 +396364,10 @@
       "names": [
         "Indiepocalypse #74",
         "Indiepocalypse #74 - Physical Edition",
-        "Naishitai: The parts I'm missing."
+        "Kongxin·Yi Shi",
+        "Naishitai: The parts I'm missing.",
+        "空心·遗尸",
+        "空心·遺屍"
       ]
     },
     {
@@ -396417,6 +396902,7 @@
         "After-State: WoLong",
         "After-State:WoLong",
         "Lingjie Qitan: Wolong",
+        "Ryoukai Kidan: Garyou",
         "灵界奇談：卧龍",
         "灵界奇谈：卧龙"
       ]
@@ -396430,9 +396916,11 @@
         "Koganei-sou to Konjiki no Agehachou - Special Edition",
         "Koganei-sou to Konjiki no Agehachou - Trial Version",
         "Koganei-sou to Konjiki no Agehachou - sprite Limited Edition",
+        "Koganei-sou to Konjiki no Agehachou with Soundtrack",
         "小金井庄与金色的扬羽蝶",
         "小金井荘と金色の揚羽蝶",
         "小金井荘と金色の揚羽蝶  sprite Limited Edition",
+        "小金井荘と金色の揚羽蝶 with サウンドトラック",
         "小金井荘と金色の揚羽蝶 体験版",
         "小金井荘と金色の揚羽蝶 初回限定特装版"
       ]
@@ -398017,6 +398505,15 @@
       ]
     },
     {
+      "steam": "3943310",
+      "bangumi": "",
+      "vndb": "v63457",
+      "names": [
+        "My Tradwife is a Femboy?",
+        "My Tradwife is a Femboy? Chapter 2"
+      ]
+    },
+    {
       "steam": "4181690",
       "bangumi": "629187",
       "vndb": "v63458",
@@ -398567,8 +399064,10 @@
         "Love Love Elf to Kozukuri Shinkon Seikatsu♪",
         "Love Love Elf to Kozukuri Shinkon Seikatsu♪ - Download Edition",
         "Love Love Elf to Kozukuri Shinkon Seikatsu♪ - Low Price Edition",
+        "Love Love Elf to Kozukuri Shinkon Seikatsu♪ - Package Edition",
         "らぶらぶエルフと子作り新婚性活♪",
         "らぶらぶエルフと子作り新婚性活♪ ダウンロード版",
+        "らぶらぶエルフと子作り新婚性活♪ パッケージ版",
         "らぶらぶエルフと子作り新婚性活♪ 廉価版"
       ]
     },
@@ -399025,6 +399524,7 @@
         "Zhong'erbing Zixunshi: Di Er Xianshi Fanyizhe",
         "Zhong'erbing Zixunshi: Di Er Xianshi Yizhe",
         "さとり中二病相談室 - 第二現実の翻訳者 -",
+        "さとり中二病相談室 -第二現実の翻訳者",
         "さとり中二病相談室 -第二現実の翻訳者-",
         "さとり中二病相談室 -第二現実の翻訳者- Early Access",
         "さとり中二病相談室 -第二現実の翻訳者- 体験版",
@@ -399367,7 +399867,7 @@
       "bangumi": "639245",
       "vndb": "v63751",
       "names": [
-        "Netorase Onsen Ryokou ~Kareshi no Hata de Deatta Bakari no Tanin bou ni iki Kurui~",
+        "Netorase Onsen Ryokou ~Kareshi no Hata de Deatta Bakari no Taninbou ni Iki Kurui~",
         "Netorase Onsen Ryokou ~Kareshi no Soba de Deatta Bakari no Taninbou ni Ikigurui~ DL Edition",
         "Netorase Onsen Ryokou ~Kareshi no Soba de Deatta Bakari no Taninbou ni Ikigurui~ PK Edition",
         "寝取らせ温泉旅行 ～彼氏の傍で出会ったばかりの他人棒にイキ狂い～",
@@ -399595,7 +400095,8 @@
       "bangumi": "722312",
       "vndb": "v63806",
       "names": [
-        "Pledged to a Princess"
+        "Pledged to a Princess",
+        "Pledged to a Princess - Teaser"
       ]
     },
     {
@@ -400140,6 +400641,7 @@
       "bangumi": "",
       "vndb": "v63977",
       "names": [
+        "Pantheon",
         "Shenqi",
         "神祇"
       ]
@@ -400788,12 +401290,15 @@
         "Chuki Chuki Eroryman - Censored Edition",
         "Jiumi Jiumi Xinggan Shangban Zu",
         "Jiumi Jiumi Xinggan Shangban Zu - Censored Edition",
+        "Jiumi Jiumi Xinggan Shangban Zu - Uncensor Patch",
         "LOVE LOVE SEXY SALARYMAN",
         "LOVE LOVE SEXY SALARYMAN - Censored Edition",
+        "LOVE LOVE SEXY SALARYMAN - Uncensor Patch",
         "ちゅきちゅきエ○リーマン",
         "ちゅきちゅきエ○リーマン 検閲版",
         "ちゅきちゅきエロリーマン",
         "啾咪啾咪性感上班族",
+        "啾咪啾咪性感上班族 - Uncensor Patch",
         "啾咪啾咪性感上班族 审查版"
       ]
     },
@@ -401776,16 +402281,6 @@
       "names": [
         "Shinshi no Tashinami",
         "紳士の嗜み"
-      ]
-    },
-    {
-      "steam": "",
-      "bangumi": "517020",
-      "vndb": "v64428",
-      "names": [
-        "Jack in the Box",
-        "Jack in the Box - Package Edition",
-        "Jack in the Box パッケージ版"
       ]
     },
     {
@@ -405563,7 +406058,8 @@
         "両腕が折れたのでHなお世話をされる話",
         "両腕が折れたのでHなお世話をされる話 ダウンロード版",
         "両腕が折れたのでHなお世話をされる話 体験版",
-        "両腕が折れたのでHなお世話をされる話 初回版"
+        "両腕が折れたのでHなお世話をされる話 初回版",
+        "因为双臂骨折了而受到H照顾的故事"
       ]
     },
     {
@@ -407691,6 +408187,7 @@
         "Higyaku no Noel",
         "Higyaku no Noel Complete Edition",
         "Higyaku no Noel S1",
+        "Higyaku no Noel S1-7",
         "Noel The Mortal Fate S1-7",
         "Noel the Mortal Fate",
         "被虐のノエル",
@@ -408824,6 +409321,57 @@
     },
     {
       "steam": "4629990",
+      "bangumi": "",
+      "vndb": "v66622",
+      "names": [
+        "FUTA FUCKS FEMBOYS",
+        "FUTA FUCKS FEMBOYS - Demo v0.029",
+        "FUTA FUCKS FEMBOYS - Demo v0.2.13",
+        "FUTA FUCKS FEMBOYS - Demo v0.3.16",
+        "FUTA FUCKS FEMBOYS - Demo v0.4.05",
+        "FUTA FUCKS FEMBOYS - Harley's Adventures DLC",
+        "FUTA FUCKS FEMBOYS - XXXL Skins Pack DLC",
+        "Futa × Weiniang - FUTA FUCKS FEMBOYS",
+        "Futa × Weiniang - FUTA FUCKS FEMBOYS - XXXL Skins Pack DLC",
+        "Futa × Weiniang FUTA FUCKS FEMBOYS",
+        "Futa × Weiniang FUTA FUCKS FEMBOYS - Demo v0.029",
+        "Futa × Weiniang FUTA FUCKS FEMBOYS - Demo v0.2.13",
+        "Futa × Weiniang FUTA FUCKS FEMBOYS - Demo v0.3.16",
+        "Futa × Weiniang FUTA FUCKS FEMBOYS - Demo v0.4.05",
+        "Futa × Weiniang: Harley de Da Maoxian DLC",
+        "Futanari × Otokonoko - FUTA FUCKS FEMBOYS",
+        "Futanari × Otokonoko - FUTA FUCKS FEMBOYS - XXXL Skins Pack DLC",
+        "Futanari × Otokonoko FUTA FUCKS FEMBOYS",
+        "Futanari × Otokonoko FUTA FUCKS FEMBOYS - Demo v0.029",
+        "Futanari × Otokonoko FUTA FUCKS FEMBOYS - Demo v0.2.13",
+        "Futanari × Otokonoko FUTA FUCKS FEMBOYS - Demo v0.4.05",
+        "Futanari × Otokonoko FUTA FUCKS FEMBOYS v0.3.16",
+        "Futanari × Otokonoko: Harley no Daiboken",
+        "《扶她×伪娘：哈莉的大冒险》DLC",
+        "《扶她×偽娘：哈莉的大冒險》DLC",
+        "『ふたなり×男の娘：ハーレイの大冒険』DLC",
+        "ふたなり×男の娘 FUTA FUCKS FEMBOYS",
+        "ふたなり×男の娘 FUTA FUCKS FEMBOYS - Demo v0.029",
+        "ふたなり×男の娘 FUTA FUCKS FEMBOYS - Demo v0.2.13",
+        "ふたなり×男の娘 FUTA FUCKS FEMBOYS - Demo v0.3.16",
+        "ふたなり×男の娘 FUTA FUCKS FEMBOYS - Demo v0.4.05",
+        "ふたなり×男の娘 FUTA FUCKS FEMBOYS - XXXL Skins Pack DLC",
+        "扶她×伪娘 FUTA FUCKS FEMBOYS",
+        "扶她×伪娘 FUTA FUCKS FEMBOYS - Demo v0.029",
+        "扶她×伪娘 FUTA FUCKS FEMBOYS - Demo v0.2.13",
+        "扶她×伪娘 FUTA FUCKS FEMBOYS - Demo v0.3.16",
+        "扶她×伪娘 FUTA FUCKS FEMBOYS - Demo v0.4.05",
+        "扶她×伪娘 FUTA FUCKS FEMBOYS - XXXL Skins Pack DLC",
+        "扶她×偽娘 FUTA FUCKS FEMBOYS",
+        "扶她×偽娘 FUTA FUCKS FEMBOYS - Demo v0.029",
+        "扶她×偽娘 FUTA FUCKS FEMBOYS - Demo v0.2.13",
+        "扶她×偽娘 FUTA FUCKS FEMBOYS - Demo v0.3.16",
+        "扶她×偽娘 FUTA FUCKS FEMBOYS - Demo v0.4.05",
+        "扶她×偽娘 FUTA FUCKS FEMBOYS - XXXL Skins Pack DLC"
+      ]
+    },
+    {
+      "steam": "4925520",
       "bangumi": "",
       "vndb": "v66622",
       "names": [
@@ -410230,9 +410778,11 @@
       "vndb": "v67381",
       "names": [
         "Kyou no Nippeke",
+        "Kyou no Nippeke - Download Edition",
         "Kyou no Nippeke - Package Edition",
         "Kyou no Nippeke - Trial Edition",
         "今日の2-X",
+        "今日の2-X ダウンロード版",
         "今日の2-X パッケージ版",
         "今日の2-X 体験版"
       ]
@@ -412203,8 +412753,8 @@
       "names": [
         "Daily Life With The Herb Girl",
         "Daily Life With The Herb Girl Demo",
-        "Honzō Musume no Chogo Nikki",
-        "Honzō Musume no Chogo Nikki Demo",
+        "Honzou Musume no Chogo Nikki",
+        "Honzou Musume no Chogo Nikki Demo",
         "Yu Zhongcaoyao Niang de Richang",
         "Yu Zhongcaoyao Niang de Richang Demo",
         "与中草药娘的日常",
@@ -412222,8 +412772,8 @@
       "names": [
         "Daily Life With The Herb Girl",
         "Daily Life With The Herb Girl Demo",
-        "Honzō Musume no Chogo Nikki",
-        "Honzō Musume no Chogo Nikki Demo",
+        "Honzou Musume no Chogo Nikki",
+        "Honzou Musume no Chogo Nikki Demo",
         "Yu Zhongcaoyao Niang de Richang",
         "Yu Zhongcaoyao Niang de Richang Demo",
         "与中草药娘的日常",
@@ -413533,20 +414083,22 @@
     },
     {
       "steam": "5223350",
-      "bangumi": "",
+      "bangumi": "735119",
       "vndb": "v68879",
       "names": [
         "strawberry season",
-        "strawberry season - Demo"
+        "strawberry season - Demo",
+        "草莓季"
       ]
     },
     {
       "steam": "5264060",
-      "bangumi": "",
+      "bangumi": "735119",
       "vndb": "v68879",
       "names": [
         "strawberry season",
-        "strawberry season - Demo"
+        "strawberry season - Demo",
+        "草莓季"
       ]
     },
     {
@@ -413964,8 +414516,8 @@
         "Zombie Police - Tatatari Mitako de Yinxi Cun Zhibo ZP",
         "Zombie Police - Tatatari Mitako no Inshu-mura Haishin ZP",
         "Zombie Police - 多多狸米塔子的因习村直播ZP",
-        "Zombie Police ~Linglie Shengxia de Xinnian~",
         "Zombie Police ~Linglie Shengxia de Xinnian~ Demo",
+        "Zombie Police ~Linlie Shengxia de Xinnian~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~ Demo",
         "Zombie Police ～凛冽盛夏的新年～",
@@ -413987,8 +414539,8 @@
         "Zombie Police - Tatatari Mitako de Yinxi Cun Zhibo ZP",
         "Zombie Police - Tatatari Mitako no Inshu-mura Haishin ZP",
         "Zombie Police - 多多狸米塔子的因习村直播ZP",
-        "Zombie Police ~Linglie Shengxia de Xinnian~",
         "Zombie Police ~Linglie Shengxia de Xinnian~ Demo",
+        "Zombie Police ~Linlie Shengxia de Xinnian~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~ Demo",
         "Zombie Police ～凛冽盛夏的新年～",
@@ -414010,8 +414562,8 @@
         "Zombie Police - Tatatari Mitako de Yinxi Cun Zhibo ZP",
         "Zombie Police - Tatatari Mitako no Inshu-mura Haishin ZP",
         "Zombie Police - 多多狸米塔子的因习村直播ZP",
-        "Zombie Police ~Linglie Shengxia de Xinnian~",
         "Zombie Police ~Linglie Shengxia de Xinnian~ Demo",
+        "Zombie Police ~Linlie Shengxia de Xinnian~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~",
         "Zombie Police ~Zombie Deka to Itetsuku Manatsu no Oshougatsu~ Demo",
         "Zombie Police ～凛冽盛夏的新年～",
@@ -414055,6 +414607,16 @@
         "ホめられて伸びるＳＲ少女たち２ ダウンロード版",
         "ホめられて伸びるＳＲ少女たち２ パッケージ版",
         "ホめられて伸びるＳＲ少女たち２ 体験版"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "715250",
+      "vndb": "v69066",
+      "names": [
+        "KOYO -RE- NIUM",
+        "Koyorenium",
+        "コヨリニウム"
       ]
     },
     {
@@ -414153,11 +414715,13 @@
         "Kitsu x Miko ~Okitsune-sama to Miko Onee-san to Sugosu, Chotto Fushigi de Tottemo Amai Natsuyasumi~ Limited Download Edition",
         "Kitsu x Miko ~Okitsune-sama to Miko Onee-san to Sugosu, Chotto Fushigi de Tottemo Amai Natsuyasumi~ Regular Download Edition",
         "Kitsu x Miko ~Okitsune-sama to Miko Onee-san to Sugosu, Chotto Fushigi de Tottemo Amai Natsuyasumi~ Regular Edition",
+        "Kitsu x Miko ~Okitsune-sama to Miko Onee-san to Sugosu, Chotto Fushigi de Tottemo Amai Natsuyasumi~ Trial Edition",
         "Kitsu x Miko ~Okitsune-sama to Miko Onee-san to Sugosu, Chotto Fushigi de Tottemo Amai Natsuyasumi~ With B2 Tapestry",
         "きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～",
         "きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～ B2タペストリー付き",
         "きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～ ダウンロード通常版",
         "きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～ ダウンロード限定版",
+        "きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～ 体験版",
         "きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～ 通常版"
       ]
     },
@@ -414901,7 +415465,9 @@
         "Summer Pockets Sunnyside Stories - Deluxe Special Edition",
         "Summer Pockets Sunnyside Stories - Download Edition",
         "Summer Pockets Sunnyside Stories - Regular Edition",
+        "Summer Pockets Sunnyside Stories - Trial Edition",
         "Summer Pockets Sunnyside Stories DL版",
+        "Summer Pockets Sunnyside Stories 体験版",
         "Summer Pockets Sunnyside Stories 豪華特典版",
         "Summer Pockets Sunnyside Stories 通常版",
         "サマーポケッツ サニーサイドストーリーズ"
@@ -415260,6 +415826,24 @@
       "names": [
         "CODE.BREACH",
         "CODE.BREACH - Demo"
+      ]
+    },
+    {
+      "steam": "5317370",
+      "bangumi": "",
+      "vndb": "v69425",
+      "names": [
+        "Next Station: The Moon",
+        "Next Station: The Moon - Demo"
+      ]
+    },
+    {
+      "steam": "5513650",
+      "bangumi": "",
+      "vndb": "v69425",
+      "names": [
+        "Next Station: The Moon",
+        "Next Station: The Moon - Demo"
       ]
     },
     {
@@ -415845,7 +416429,17 @@
       "bangumi": "",
       "vndb": "v69735",
       "names": [
-        "Femboy Apocalypse"
+        "Femboy Apocalypse",
+        "Femboy Apocalypse Demo"
+      ]
+    },
+    {
+      "steam": "5234830",
+      "bangumi": "",
+      "vndb": "v69735",
+      "names": [
+        "Femboy Apocalypse",
+        "Femboy Apocalypse Demo"
       ]
     },
     {
@@ -415861,7 +416455,17 @@
       "bangumi": "",
       "vndb": "v69737",
       "names": [
-        "Femboy Futa Dorm"
+        "Femboy Futa Dorm",
+        "Femboy Futa Dorm Demo"
+      ]
+    },
+    {
+      "steam": "5252780",
+      "bangumi": "",
+      "vndb": "v69737",
+      "names": [
+        "Femboy Futa Dorm",
+        "Femboy Futa Dorm Demo"
       ]
     },
     {
@@ -415869,7 +416473,17 @@
       "bangumi": "",
       "vndb": "v69738",
       "names": [
-        "Femboy Hot Springs"
+        "Femboy Hot Springs",
+        "Femboy Hot Springs Demo"
+      ]
+    },
+    {
+      "steam": "5118750",
+      "bangumi": "",
+      "vndb": "v69738",
+      "names": [
+        "Femboy Hot Springs",
+        "Femboy Hot Springs Demo"
       ]
     },
     {
@@ -417309,7 +417923,7 @@
     },
     {
       "steam": "4163520",
-      "bangumi": "",
+      "bangumi": "734536",
       "vndb": "v70123",
       "names": [
         "Mermaids are Seafood",
@@ -417318,7 +417932,7 @@
     },
     {
       "steam": "4572670",
-      "bangumi": "",
+      "bangumi": "734536",
       "vndb": "v70123",
       "names": [
         "Mermaids are Seafood",
@@ -417354,7 +417968,17 @@
       "bangumi": "717797",
       "vndb": "v70137",
       "names": [
-        "Girl & Scarecrow"
+        "Girl & Scarecrow",
+        "Girl & Scarecrow - Demo"
+      ]
+    },
+    {
+      "steam": "5116530",
+      "bangumi": "717797",
+      "vndb": "v70137",
+      "names": [
+        "Girl & Scarecrow",
+        "Girl & Scarecrow - Demo"
       ]
     },
     {
@@ -418315,7 +418939,7 @@
     },
     {
       "steam": "5353140",
-      "bangumi": "",
+      "bangumi": "734528",
       "vndb": "v70507",
       "names": [
         "Ta Yu Ta de Feifa Gongshi",
@@ -418368,6 +418992,14 @@
     },
     {
       "steam": "5111980",
+      "bangumi": "",
+      "vndb": "v70529",
+      "names": [
+        "Highschool J"
+      ]
+    },
+    {
+      "steam": "5113820",
       "bangumi": "",
       "vndb": "v70529",
       "names": [
@@ -418942,7 +419574,7 @@
     },
     {
       "steam": "5475160",
-      "bangumi": "",
+      "bangumi": "735174",
       "vndb": "v70744",
       "names": [
         "Shiyu Weijin Shi",
@@ -419282,6 +419914,15 @@
         "王様恋愛 ミニファンディスク ロイヤルスイート 初回版",
         "王様恋愛 ミニファンディスク ロイヤルスイート 豪華限定版",
         "王様恋愛ミニファンディスク ロイヤルスイート"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "735054",
+      "vndb": "v70828",
+      "names": [
+        "Shizen to Roman no Higan",
+        "自然と浪漫の彼岸"
       ]
     },
     {
@@ -419794,7 +420435,19 @@
       "bangumi": "",
       "vndb": "v70910",
       "names": [
-        "Baking With Chocolate"
+        "Baking With Chocolate",
+        "Baking With Chocolate - Demo",
+        "Baking With Chocolate v0.08"
+      ]
+    },
+    {
+      "steam": "4873570",
+      "bangumi": "",
+      "vndb": "v70910",
+      "names": [
+        "Baking With Chocolate",
+        "Baking With Chocolate - Demo",
+        "Baking With Chocolate v0.08"
       ]
     },
     {
@@ -420020,7 +420673,7 @@
     },
     {
       "steam": "5584120",
-      "bangumi": "",
+      "bangumi": "734814",
       "vndb": "v70997",
       "names": [
         "Tell Me How I Can Hurt You"
@@ -420202,18 +420855,39 @@
     },
     {
       "steam": "",
+      "bangumi": "734543",
+      "vndb": "v71103",
+      "names": [
+        "Wisteria -I live my own life-",
+        "ウィステリア -I live my own life-",
+        "ウィステリア-I live my own life-"
+      ]
+    },
+    {
+      "steam": "",
       "bangumi": "729314",
       "vndb": "v71104",
       "names": [
         "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~",
         "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Download Deluxe Edition",
         "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Download Edition",
+        "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Kokkuri-san Dakimakura Cover Included",
         "Heppoko Choroi zo Houkago no Kokkuri-san! ~Ganbaru Kokkuri-san wa Ecchii Kyonyuu Yuurei~ Package Edition",
         "こっくりさん",
         "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～",
+        "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ こっくりさん抱き枕カバー付き",
         "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ ダウンロード版",
         "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ ダウンロード豪華版",
         "へっぽこチョロいぞ放課後のこっくりさん！ ～がんばるこっくりさんはえっちぃ巨乳幽霊～ パッケージ版"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "734669",
+      "vndb": "v71106",
+      "names": [
+        "Aqua Chime",
+        "アクアチャイム"
       ]
     },
     {
@@ -420232,6 +420906,741 @@
       "names": [
         "Cyrurgia",
         "Cyrurgia - Demo"
+      ]
+    },
+    {
+      "steam": "5584870",
+      "bangumi": "",
+      "vndb": "v71126",
+      "names": [
+        "Le Cœur de l'Hydre"
+      ]
+    },
+    {
+      "steam": "4767880",
+      "bangumi": "726753",
+      "vndb": "v71127",
+      "names": [
+        "The Caffeine Chronicles"
+      ]
+    },
+    {
+      "steam": "3604750",
+      "bangumi": "",
+      "vndb": "v71129",
+      "names": [
+        "Dominated By: Yandere Goth Childhood Friend"
+      ]
+    },
+    {
+      "steam": "3583010",
+      "bangumi": "",
+      "vndb": "v71132",
+      "names": [
+        "My New Roommate Is a Jealous Sadist"
+      ]
+    },
+    {
+      "steam": "3393080",
+      "bangumi": "",
+      "vndb": "v71138",
+      "names": [
+        "Femboy Propaganda",
+        "Femboy Propaganda v0.3"
+      ]
+    },
+    {
+      "steam": "5484900",
+      "bangumi": "",
+      "vndb": "v71142",
+      "names": [
+        "Sinful States of America"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "309959",
+      "vndb": "v71146",
+      "names": [
+        "Ningyo Hime ~Majo no Kotae~",
+        "人魚姫　～魔女の答え～"
+      ]
+    },
+    {
+      "steam": "2201580",
+      "bangumi": "",
+      "vndb": "v71166",
+      "names": [
+        "Lust & Life"
+      ]
+    },
+    {
+      "steam": "1755880",
+      "bangumi": "",
+      "vndb": "v71167",
+      "names": [
+        "Island of Lust"
+      ]
+    },
+    {
+      "steam": "5103030",
+      "bangumi": "",
+      "vndb": "v71183",
+      "names": [
+        "a sproutingale"
+      ]
+    },
+    {
+      "steam": "2060530",
+      "bangumi": "",
+      "vndb": "v71189",
+      "names": [
+        "Hot Sauna",
+        "ホットサウナ",
+        "热桑拿"
+      ]
+    },
+    {
+      "steam": "5620780",
+      "bangumi": "",
+      "vndb": "v71191",
+      "names": [
+        "The Time the Ice Melts",
+        "The Time the Ice Melts (Secret Plus)"
+      ]
+    },
+    {
+      "steam": "4462940",
+      "bangumi": "",
+      "vndb": "v71207",
+      "names": [
+        "Harbor of Vows",
+        "Harbor of Vows - Demo"
+      ]
+    },
+    {
+      "steam": "4565950",
+      "bangumi": "",
+      "vndb": "v71207",
+      "names": [
+        "Harbor of Vows",
+        "Harbor of Vows - Demo"
+      ]
+    },
+    {
+      "steam": "5579440",
+      "bangumi": "",
+      "vndb": "v71208",
+      "names": [
+        "Ni Pusa",
+        "泥菩萨"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "695446",
+      "vndb": "v71209",
+      "names": [
+        "Marginalia ~Distorted Pearl~",
+        "Marginalia ~Yuganda Shinju~",
+        "Marginalia ~Yuganda Shinju~ Package Edition",
+        "Marginalia ~Yuganda Shinju~ Trial Edition ver.2.00",
+        "Marginalia〜歪んだ真珠〜",
+        "Marginalia〜歪んだ真珠〜 パッケージ版",
+        "Marginalia〜歪んだ真珠〜 体験版ver.2.00"
+      ]
+    },
+    {
+      "steam": "4273740",
+      "bangumi": "681448",
+      "vndb": "v71214",
+      "names": [
+        "Memory alteration",
+        "Memory alteration - DLC Rebirth and Revenge in the Netherworld",
+        "Memory alteration - DLC Soul of Ten Thousand Machines 2"
+      ]
+    },
+    {
+      "steam": "4424860",
+      "bangumi": "681448",
+      "vndb": "v71214",
+      "names": [
+        "Memory alteration",
+        "Memory alteration - DLC Rebirth and Revenge in the Netherworld",
+        "Memory alteration - DLC Soul of Ten Thousand Machines 2"
+      ]
+    },
+    {
+      "steam": "4599940",
+      "bangumi": "681448",
+      "vndb": "v71214",
+      "names": [
+        "Memory alteration",
+        "Memory alteration - DLC Rebirth and Revenge in the Netherworld",
+        "Memory alteration - DLC Soul of Ten Thousand Machines 2"
+      ]
+    },
+    {
+      "steam": "5087290",
+      "bangumi": "",
+      "vndb": "v71217",
+      "names": [
+        "Sexy female neighbor and her wet cucumber"
+      ]
+    },
+    {
+      "steam": "4858420",
+      "bangumi": "",
+      "vndb": "v71219",
+      "names": [
+        "Tutor's Gentle Trap"
+      ]
+    },
+    {
+      "steam": "3621870",
+      "bangumi": "",
+      "vndb": "v71220",
+      "names": [
+        "OKeverything:Evil Boy 1001 Sinful Reincarnations"
+      ]
+    },
+    {
+      "steam": "4377170",
+      "bangumi": "",
+      "vndb": "v71221",
+      "names": [
+        "Iceberg Boss's Dominant Plunder"
+      ]
+    },
+    {
+      "steam": "4900200",
+      "bangumi": "",
+      "vndb": "v71222",
+      "names": [
+        "Doctor Mother-in-law Wants My Baby"
+      ]
+    },
+    {
+      "steam": "4167440",
+      "bangumi": "",
+      "vndb": "v71223",
+      "names": [
+        "OKeverything：3 werewolf female castle owners & a super black gardener",
+        "OKeverything：3 werewolf female castle owners & a super black gardener - DLC British Warrior and Female Knight"
+      ]
+    },
+    {
+      "steam": "4511360",
+      "bangumi": "",
+      "vndb": "v71223",
+      "names": [
+        "OKeverything：3 werewolf female castle owners & a super black gardener",
+        "OKeverything：3 werewolf female castle owners & a super black gardener - DLC British Warrior and Female Knight"
+      ]
+    },
+    {
+      "steam": "4273660",
+      "bangumi": "",
+      "vndb": "v71224",
+      "names": [
+        "Beauties love my quantum entanglement wine"
+      ]
+    },
+    {
+      "steam": "4856940",
+      "bangumi": "",
+      "vndb": "v71225",
+      "names": [
+        "Conglomerate Illegitimate Daughter Serves Hero"
+      ]
+    },
+    {
+      "steam": "4273700",
+      "bangumi": "",
+      "vndb": "v71226",
+      "names": [
+        "ShotSun Man & His Beauties"
+      ]
+    },
+    {
+      "steam": "3649410",
+      "bangumi": "",
+      "vndb": "v71227",
+      "names": [
+        "OKEverything X Myth: Super Sexy Fairy",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Dragon Girl of Rhineburg",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Forbidden love between fairy and demon",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Holy Light Vampire Doctor",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Vampire noblewoman"
+      ]
+    },
+    {
+      "steam": "4296050",
+      "bangumi": "",
+      "vndb": "v71227",
+      "names": [
+        "OKEverything X Myth: Super Sexy Fairy",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Dragon Girl of Rhineburg",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Forbidden love between fairy and demon",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Holy Light Vampire Doctor",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Vampire noblewoman"
+      ]
+    },
+    {
+      "steam": "4324790",
+      "bangumi": "",
+      "vndb": "v71227",
+      "names": [
+        "OKEverything X Myth: Super Sexy Fairy",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Dragon Girl of Rhineburg",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Forbidden love between fairy and demon",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Holy Light Vampire Doctor",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Vampire noblewoman"
+      ]
+    },
+    {
+      "steam": "4345600",
+      "bangumi": "",
+      "vndb": "v71227",
+      "names": [
+        "OKEverything X Myth: Super Sexy Fairy",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Dragon Girl of Rhineburg",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Forbidden love between fairy and demon",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Holy Light Vampire Doctor",
+        "OKEverything X Myth: Super Sexy Fairy - DLC Vampire noblewoman"
+      ]
+    },
+    {
+      "steam": "4861200",
+      "bangumi": "",
+      "vndb": "v71228",
+      "names": [
+        "Pure Nun's Redemption Request"
+      ]
+    },
+    {
+      "steam": "4920940",
+      "bangumi": "",
+      "vndb": "v71229",
+      "names": [
+        "Widow Begs Me to Be Her Master"
+      ]
+    },
+    {
+      "steam": "4856930",
+      "bangumi": "",
+      "vndb": "v71230",
+      "names": [
+        "Weak Mistress's Disguise"
+      ]
+    },
+    {
+      "steam": "4377160",
+      "bangumi": "",
+      "vndb": "v71231",
+      "names": [
+        "Mechanic and Healing Girl"
+      ]
+    },
+    {
+      "steam": "4177500",
+      "bangumi": "",
+      "vndb": "v71232",
+      "names": [
+        "Professor mother-in-law begged me to get pregnant"
+      ]
+    },
+    {
+      "steam": "4377040",
+      "bangumi": "",
+      "vndb": "v71233",
+      "names": [
+        "I am a bad guy in school bullying"
+      ]
+    },
+    {
+      "steam": "4562630",
+      "bangumi": "",
+      "vndb": "v71234",
+      "names": [
+        "The Lord of Chaos and His Beautiful Succubi"
+      ]
+    },
+    {
+      "steam": "3296530",
+      "bangumi": "",
+      "vndb": "v71236",
+      "names": [
+        "The Rise of the New Han Prince 2"
+      ]
+    },
+    {
+      "steam": "3296540",
+      "bangumi": "",
+      "vndb": "v71237",
+      "names": [
+        "My Kirin kidney and my beloved teachers"
+      ]
+    },
+    {
+      "steam": "3296550",
+      "bangumi": "",
+      "vndb": "v71238",
+      "names": [
+        "My Kirin kidney and my beloved teachers 2"
+      ]
+    },
+    {
+      "steam": "4273730",
+      "bangumi": "",
+      "vndb": "v71239",
+      "names": [
+        "DIY AI Perfect Girlfriend",
+        "DIY AI Perfect Girlfriend - DLC Ancient Xuan Clan Descendant Girlfriend",
+        "DIY AI Perfect Girlfriend - DLC female assassin"
+      ]
+    },
+    {
+      "steam": "4315290",
+      "bangumi": "",
+      "vndb": "v71239",
+      "names": [
+        "DIY AI Perfect Girlfriend",
+        "DIY AI Perfect Girlfriend - DLC Ancient Xuan Clan Descendant Girlfriend",
+        "DIY AI Perfect Girlfriend - DLC female assassin"
+      ]
+    },
+    {
+      "steam": "4584740",
+      "bangumi": "",
+      "vndb": "v71239",
+      "names": [
+        "DIY AI Perfect Girlfriend",
+        "DIY AI Perfect Girlfriend - DLC Ancient Xuan Clan Descendant Girlfriend",
+        "DIY AI Perfect Girlfriend - DLC female assassin"
+      ]
+    },
+    {
+      "steam": "3212120",
+      "bangumi": "",
+      "vndb": "v71242",
+      "names": [
+        "OKeverything with 3000 beauties 2"
+      ]
+    },
+    {
+      "steam": "4377380",
+      "bangumi": "",
+      "vndb": "v71243",
+      "names": [
+        "Bianhe River Monster"
+      ]
+    },
+    {
+      "steam": "4377320",
+      "bangumi": "",
+      "vndb": "v71244",
+      "names": [
+        "Dimension Doctor: Succubus Clinic"
+      ]
+    },
+    {
+      "steam": "4377340",
+      "bangumi": "",
+      "vndb": "v71245",
+      "names": [
+        "Cage Bar: The Hunting Game"
+      ]
+    },
+    {
+      "steam": "4377300",
+      "bangumi": "",
+      "vndb": "v71246",
+      "names": [
+        "Transforming my fiancée"
+      ]
+    },
+    {
+      "steam": "4377220",
+      "bangumi": "",
+      "vndb": "v71247",
+      "names": [
+        "The charming and beautiful proprietress"
+      ]
+    },
+    {
+      "steam": "3212370",
+      "bangumi": "",
+      "vndb": "v71248",
+      "names": [
+        "OKeverything with 3000 beauties 3",
+        "OKeverything with 3000 beauties 3 - DLC Christmas Zombie Girlfriend",
+        "OKeverything with 3000 beauties 3 - DLC New Year Curse",
+        "OKeverything with 3000 beauties 3 - DLC Vampire Despair City"
+      ]
+    },
+    {
+      "steam": "4271100",
+      "bangumi": "",
+      "vndb": "v71248",
+      "names": [
+        "OKeverything with 3000 beauties 3",
+        "OKeverything with 3000 beauties 3 - DLC Christmas Zombie Girlfriend",
+        "OKeverything with 3000 beauties 3 - DLC New Year Curse",
+        "OKeverything with 3000 beauties 3 - DLC Vampire Despair City"
+      ]
+    },
+    {
+      "steam": "4280700",
+      "bangumi": "",
+      "vndb": "v71248",
+      "names": [
+        "OKeverything with 3000 beauties 3",
+        "OKeverything with 3000 beauties 3 - DLC Christmas Zombie Girlfriend",
+        "OKeverything with 3000 beauties 3 - DLC New Year Curse",
+        "OKeverything with 3000 beauties 3 - DLC Vampire Despair City"
+      ]
+    },
+    {
+      "steam": "4324070",
+      "bangumi": "",
+      "vndb": "v71248",
+      "names": [
+        "OKeverything with 3000 beauties 3",
+        "OKeverything with 3000 beauties 3 - DLC Christmas Zombie Girlfriend",
+        "OKeverything with 3000 beauties 3 - DLC New Year Curse",
+        "OKeverything with 3000 beauties 3 - DLC Vampire Despair City"
+      ]
+    },
+    {
+      "steam": "3296630",
+      "bangumi": "",
+      "vndb": "v71249",
+      "names": [
+        "Rebirth of Legal maniac 2",
+        "Rebirth of Legal maniac 2 - DLC Campus Storm: I Shielded the School Beauty from a Bullet",
+        "Rebirth of Legal maniac 2 - DLC King of Digital Black Gold",
+        "Rebirth of Legal maniac 2 - DLC The Bloodstained Academy of Organ \"Donation\"",
+        "Rebirth of Legal maniac 2 - DLC Transforms the Workplace"
+      ]
+    },
+    {
+      "steam": "4293240",
+      "bangumi": "",
+      "vndb": "v71249",
+      "names": [
+        "Rebirth of Legal maniac 2",
+        "Rebirth of Legal maniac 2 - DLC Campus Storm: I Shielded the School Beauty from a Bullet",
+        "Rebirth of Legal maniac 2 - DLC King of Digital Black Gold",
+        "Rebirth of Legal maniac 2 - DLC The Bloodstained Academy of Organ \"Donation\"",
+        "Rebirth of Legal maniac 2 - DLC Transforms the Workplace"
+      ]
+    },
+    {
+      "steam": "4293500",
+      "bangumi": "",
+      "vndb": "v71249",
+      "names": [
+        "Rebirth of Legal maniac 2",
+        "Rebirth of Legal maniac 2 - DLC Campus Storm: I Shielded the School Beauty from a Bullet",
+        "Rebirth of Legal maniac 2 - DLC King of Digital Black Gold",
+        "Rebirth of Legal maniac 2 - DLC The Bloodstained Academy of Organ \"Donation\"",
+        "Rebirth of Legal maniac 2 - DLC Transforms the Workplace"
+      ]
+    },
+    {
+      "steam": "4293510",
+      "bangumi": "",
+      "vndb": "v71249",
+      "names": [
+        "Rebirth of Legal maniac 2",
+        "Rebirth of Legal maniac 2 - DLC Campus Storm: I Shielded the School Beauty from a Bullet",
+        "Rebirth of Legal maniac 2 - DLC King of Digital Black Gold",
+        "Rebirth of Legal maniac 2 - DLC The Bloodstained Academy of Organ \"Donation\"",
+        "Rebirth of Legal maniac 2 - DLC Transforms the Workplace"
+      ]
+    },
+    {
+      "steam": "4324890",
+      "bangumi": "",
+      "vndb": "v71249",
+      "names": [
+        "Rebirth of Legal maniac 2",
+        "Rebirth of Legal maniac 2 - DLC Campus Storm: I Shielded the School Beauty from a Bullet",
+        "Rebirth of Legal maniac 2 - DLC King of Digital Black Gold",
+        "Rebirth of Legal maniac 2 - DLC The Bloodstained Academy of Organ \"Donation\"",
+        "Rebirth of Legal maniac 2 - DLC Transforms the Workplace"
+      ]
+    },
+    {
+      "steam": "4377020",
+      "bangumi": "",
+      "vndb": "v71250",
+      "names": [
+        "Iron Coffin Ice Queen: Her Gaze Awakens My Beast"
+      ]
+    },
+    {
+      "steam": "4831230",
+      "bangumi": "",
+      "vndb": "v71251",
+      "names": [
+        "Special Bloodline Lawyer: Fallen Angel's Container"
+      ]
+    },
+    {
+      "steam": "5087300",
+      "bangumi": "",
+      "vndb": "v71252",
+      "names": [
+        "Three Married Ladies Only Obey Me"
+      ]
+    },
+    {
+      "steam": "4377080",
+      "bangumi": "",
+      "vndb": "v71253",
+      "names": [
+        "Brain-eating Bride"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "696038",
+      "vndb": "v71254",
+      "names": [
+        "Momihogu ~Himitsu no Massage-ten~",
+        "もみほぐ～秘蜜のマッサージ店～"
+      ]
+    },
+    {
+      "steam": "5551530",
+      "bangumi": "",
+      "vndb": "v71280",
+      "names": [
+        "The Catfolk Distribution System: Futa and Femboy"
+      ]
+    },
+    {
+      "steam": "4355490",
+      "bangumi": "713192",
+      "vndb": "v71281",
+      "names": [
+        "Sese Ouxiang Tuimotuan - Sex-Pop Demon Hunters",
+        "Sex-Pop Demon Hunters",
+        "セクポップ・デーモンハンターズ",
+        "セクポップ・デーモンハンターズ Sex-Pop Demon Hunters",
+        "瑟瑟偶像退魔团",
+        "瑟瑟偶像退魔团 Sex-Pop Demon Hunters",
+        "瑟瑟偶像退魔團",
+        "瑟瑟偶像退魔團 Sex-Pop Demon Hunters",
+        "섹스팝 데몬 헌터스"
+      ]
+    },
+    {
+      "steam": "4463730",
+      "bangumi": "",
+      "vndb": "v71282",
+      "names": [
+        "Sexpatch: Horny Capes"
+      ]
+    },
+    {
+      "steam": "2121260",
+      "bangumi": "",
+      "vndb": "v71289",
+      "names": [
+        "My Mad Scientist Roommate Turned Me Into Her Personal Robotic Battle Maiden?!?"
+      ]
+    },
+    {
+      "steam": "4299320",
+      "bangumi": "",
+      "vndb": "v71296",
+      "names": [
+        "Shuju Qilu",
+        "Zhan Shuang Pamishi Tongren Youxi: Shuju Qilu",
+        "战双帕弥什同人游戏：数据歧路",
+        "数据歧路"
+      ]
+    },
+    {
+      "steam": "3982430",
+      "bangumi": "",
+      "vndb": "v71297",
+      "names": [
+        "Omertà: Mafia Novel"
+      ]
+    },
+    {
+      "steam": "4070920",
+      "bangumi": "",
+      "vndb": "v71318",
+      "names": [
+        "FRESHMAN"
+      ]
+    },
+    {
+      "steam": "3946370",
+      "bangumi": "679234",
+      "vndb": "v71328",
+      "names": [
+        "Untamed Lust",
+        "Untamed Lust - Demo"
+      ]
+    },
+    {
+      "steam": "4174450",
+      "bangumi": "679234",
+      "vndb": "v71328",
+      "names": [
+        "Untamed Lust",
+        "Untamed Lust - Demo"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "696381",
+      "vndb": "v71330",
+      "names": [
+        "CRACK LACK GOOD LUCK AFTER STORY",
+        "CRACK LACK GOODLUCK AFTER STORY",
+        "クラックラックグッドラック"
+      ]
+    },
+    {
+      "steam": "",
+      "bangumi": "606270",
+      "vndb": "v71332",
+      "names": [
+        "Summer Note"
+      ]
+    },
+    {
+      "steam": "4388120",
+      "bangumi": "",
+      "vndb": "v71349",
+      "names": [
+        "Act of God",
+        "Fukakouryoku",
+        "不可抗力"
+      ]
+    },
+    {
+      "steam": "4794910",
+      "bangumi": "698604",
+      "vndb": "v71350",
+      "names": [
+        "Haixi'an Zhi Ge: 0 Hao Longgu",
+        "海希安之歌：0号龙骨"
+      ]
+    },
+    {
+      "steam": "5673720",
+      "bangumi": "",
+      "vndb": "v71364",
+      "names": [
+        "A Week To Remember"
       ]
     }
   ]
